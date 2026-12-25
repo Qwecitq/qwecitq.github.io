@@ -21,7 +21,7 @@
   "monogram": "KTQ",
   "about": {
     "heading": "An early-career program in extremes, from process to prediction.",
-    "lede": "My work sits at the intersection of dynamical meteorology, climate extremes, and data-intensive Earth-system science.",
+    "lede": "My work sits at the intersection of dynamical meteorology -- both single and compound meteorological processes --, climate extremes, and data-intensive Earth-system science.",
     "paragraphs": [
       "I am a Visiting Assistant Professor in the Department of Earth, Atmospheric, and Planetary Sciences at Purdue University. I lead undergraduate and graduate instruction in climate science, synoptic meteorology, weather analysis, and advanced Earth-science data analysis, and I am building an independent research program on extreme-weather dynamics, predictability, climate intervention, and process-oriented evaluation of AI weather models.",
       "Before Purdue I was a postdoctoral researcher in Atmospheric Sciences at Texas A&M University, working on tropical cyclones, convection-permitting regional simulations, pseudo-global-warming experiments, and AI-based large-ensemble prediction. I earned my Ph.D. (2025) and M.S. (2023) in Earth and Atmospheric Science at Indiana University Bloomington, where my research spanned atmospheric-river detection and dynamics, compound mesoscale convective system and low-pressure-system events, climate extremes, and solar climate intervention. I completed a B.S. in Meteorology and Climate Science at Kwame Nkrumah University of Science and Technology in 2020, with research mentors Leonard K. Amekudzi and Jeffrey N. A. Aryee.",
@@ -32,7 +32,6 @@
       "CASCADE",
       "RGMA",
       "African-SWIFT",
-      "NSF co-PI, proposal under review",
       "UK ARIA ECC Oversight Committee"
     ],
     "trajectory": [
@@ -72,9 +71,9 @@
         "id": "convection",
         "number": "02",
         "title": "What controls rare and warming-sensitive tropical cyclones?",
-        "text": "I study tropical cyclones and organized convection with convection-permitting modeling, including Hurricane Maria under pseudo-global warming with MPAS-A and Tropical Cyclone Hidaya.",
+        "text": "I study tropical cyclones and organized convection with convection-permitting modeling under current, pseudo-global warming, and climate intervention scenarios using MPAS-A.",
         "focusTitle": "Tropical cyclones and convection-permitting modeling",
-        "focusText": "I use convection-permitting MPAS-A simulations and storm-scale diagnostics to study high-impact tropical cyclones, including Hurricane Maria under pseudo-global warming and the rare near-equatorial landfall of Tropical Cyclone Hidaya.",
+        "focusText": "I use convection-permitting MPAS-A simulations and storm-scale diagnostics to study high-impact tropical cyclones (e.g., Hurricane Maria under pseudo-global warming and the rare near-equatorial landfall of Tropical Cyclone Hidaya).",
         "filter": "tropical-cyclones-mcs"
       },
       {
@@ -90,9 +89,9 @@
         "id": "intervention",
         "number": "04",
         "title": "How does climate intervention change extreme-event risk?",
-        "text": "Using ARISE-SAI-1.5 and related experiments, I evaluate atmospheric rivers, West African monsoon rainfall, heatwaves, and humid-heat exposure under stratospheric aerosol injection.",
-        "focusTitle": "Climate intervention and extreme-event risk",
-        "focusText": "Using ARISE-SAI-1.5 and related experiments, I evaluate atmospheric rivers, West African monsoon rainfall, heatwaves, and humid-heat exposure under stratospheric aerosol injection.",
+        "text": "Using climate intervention related experiments, I evaluate atmospheric rivers, monsoon rainfall systems, heatwaves, and humid-heat exposure.",
+        "focusTitle": "Climate intervention and extreme-event risk, policy, and adaptation",
+        "focusText": "Using SAI and related experiments, I evaluate atmospheric rivers, monsoon rainfall, heatwaves, and humid-heat exposure. I further assess how climate inervention might inform policy and adaptation.",
         "filter": "climate-intervention"
       }
     ]
@@ -101,5 +100,5 @@
     "heading": "Peer-reviewed work and manuscripts in review.",
     "lede": "The record below merges the CV with verified ORCID and OpenAlex records for Kwesi T. Quagraine. First or corresponding-author papers are marked with an asterisk. Kwesi T. Quagraine is set in bold."
   },
-  "citeNote": "Please identify Kwesi T. Quagraine (Kwesi Twentwewa Quagraine) by ORCID 0000-0002-6452-1847. A related researcher, Kwesi A. Quagraine, publishes under a different ORCID."
+  "citeNote": "Please identify Kwesi T. Quagraine (Kwesi Twentwewa Quagraine) by ORCID 0000-0002-6452-1847."
 }
