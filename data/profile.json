@@ -1,0 +1,105 @@
+{
+  "note": "Edit this file to change the homepage identity, biography, trajectory, research questions, and contact links. No HTML edits are required.",
+  "name": "Kwesi T. Quagraine",
+  "shortName": "Kwesi T. Quagraine",
+  "fullName": "Kwesi Twentwewa Quagraine",
+  "honorific": "Ph.D.",
+  "pageTitle": "Kwesi T. Quagraine, Ph.D. · Atmospheric & Climate Scientist",
+  "metaDescription": "Kwesi T. Quagraine, Ph.D., Visiting Assistant Professor of Earth, Atmospheric, and Planetary Sciences at Purdue University. Research on atmospheric rivers, tropical convection, climate intervention, and AI weather-model evaluation.",
+  "brandKicker": "EAPS · Purdue",
+  "kicker": "Atmospheric & climate science",
+  "title": "Visiting Assistant Professor · Earth, Atmospheric, and Planetary Sciences · Purdue University",
+  "mission": "I study how atmospheric rivers, tropical convection, and climate intervention reshape the dynamics and predictability of high-impact weather extremes.",
+  "location": "West Lafayette, Indiana",
+  "email": "ktquagra@purdue.edu",
+  "orcid": "0000-0002-6452-1847",
+  "github": "https://github.com/Qwecitq",
+  "cvPath": "assets/cv/Quagraine_CV.pdf",
+  "headshot": null,
+  "headshotAlt": "Portrait of Kwesi T. Quagraine",
+  "headshotNote": "Set headshot to assets/img/headshot.jpg after saving that file. Leave null, or keep the path if the file is missing, to show the KTQ monogram.",
+  "monogram": "KTQ",
+  "about": {
+    "heading": "An early-career program in extremes, from process to prediction.",
+    "lede": "My work sits at the intersection of dynamical meteorology, climate extremes, and data-intensive Earth-system science.",
+    "paragraphs": [
+      "I am a Visiting Assistant Professor in the Department of Earth, Atmospheric, and Planetary Sciences at Purdue University. I lead undergraduate and graduate instruction in climate science, synoptic meteorology, weather analysis, and advanced Earth-science data analysis, and I am building an independent research program on extreme-weather dynamics, predictability, climate intervention, and process-oriented evaluation of AI weather models.",
+      "Before Purdue I was a postdoctoral researcher in Atmospheric Sciences at Texas A&M University, working on tropical cyclones, convection-permitting regional simulations, pseudo-global-warming experiments, and AI-based large-ensemble prediction. I earned my Ph.D. (2025) and M.S. (2023) in Earth and Atmospheric Science at Indiana University Bloomington, where my research spanned atmospheric-river detection and dynamics, compound mesoscale convective system and low-pressure-system events, climate extremes, and solar climate intervention. I completed a B.S. in Meteorology and Climate Science at Kwame Nkrumah University of Science and Technology in 2020, with research mentors Leonard K. Amekudzi and Jeffrey N. A. Aryee.",
+      "My collaborations include ARTMIP, CASCADE, RGMA, and GCRF African-SWIFT. I am co-PI on an NSF proposal under review that evaluates tropical weather extremes under solar climate intervention with convection-permitting MPAS-A simulations, and I serve on the UK ARIA Exploring Climate Cooling Oversight Committee."
+    ],
+    "chips": [
+      "ARTMIP",
+      "CASCADE",
+      "RGMA",
+      "African-SWIFT",
+      "NSF co-PI, proposal under review",
+      "UK ARIA ECC Oversight Committee"
+    ],
+    "trajectory": [
+      {
+        "institution": "Purdue University",
+        "detail": "Visiting Assistant Professor · 2026–Present"
+      },
+      {
+        "institution": "Texas A&M University",
+        "detail": "Postdoctoral Researcher · 2025–2026"
+      },
+      {
+        "institution": "Indiana University Bloomington",
+        "detail": "Ph.D. 2025 · M.S. 2023 · Earth and Atmospheric Science"
+      },
+      {
+        "institution": "KNUST, Ghana",
+        "detail": "B.S. Meteorology and Climate Science · 2020"
+      }
+    ]
+  },
+  "research": {
+    "heading": "Four questions driving the work.",
+    "lede": "Select a scale in the diagram to highlight the corresponding question and papers. The graphic is a schematic of moisture transport and research systems, not a forecast product.",
+    "defaultFocus": "convection",
+    "questions": [
+      {
+        "id": "rivers",
+        "number": "01",
+        "title": "How do atmospheric rivers and compound tropical systems organize extreme precipitation?",
+        "text": "Through ARTMIP and related diagnostics, I examine atmospheric-river detection, landfalling composites, and compound MCS–low-pressure-system events, including the ARCAT categorization toolkit.",
+        "focusTitle": "Atmospheric rivers and compound tropical extremes",
+        "focusText": "Through ARTMIP and related diagnostics, I examine atmospheric-river detection, landfalling composites, compound MCS–low-pressure-system events, and categorization with the ARCAT toolkit.",
+        "filter": "atmospheric-rivers"
+      },
+      {
+        "id": "convection",
+        "number": "02",
+        "title": "What controls rare and warming-sensitive tropical cyclones?",
+        "text": "I study tropical cyclones and organized convection with convection-permitting modeling, including Hurricane Maria under pseudo-global warming with MPAS-A and Tropical Cyclone Hidaya.",
+        "focusTitle": "Tropical cyclones and convection-permitting modeling",
+        "focusText": "I use convection-permitting MPAS-A simulations and storm-scale diagnostics to study high-impact tropical cyclones, including Hurricane Maria under pseudo-global warming and the rare near-equatorial landfall of Tropical Cyclone Hidaya.",
+        "filter": "tropical-cyclones-mcs"
+      },
+      {
+        "id": "ai",
+        "number": "03",
+        "title": "Do AI weather models remain physically faithful in the extremes?",
+        "text": "I lead process-oriented evaluation of large-ensemble AI forecasts, testing predictability, rare-event detection, and uncertainty for heatwaves and extreme atmospheric rivers.",
+        "focusTitle": "Process-oriented evaluation of AI weather models",
+        "focusText": "I lead process-oriented evaluation of large-ensemble AI forecasts, testing long-lead predictability, rare-event detection, ensemble-size benefits, and uncertainty.",
+        "filter": "ai-modeling"
+      },
+      {
+        "id": "intervention",
+        "number": "04",
+        "title": "How does climate intervention change extreme-event risk?",
+        "text": "Using ARISE-SAI-1.5 and related experiments, I evaluate atmospheric rivers, West African monsoon rainfall, heatwaves, and humid-heat exposure under stratospheric aerosol injection.",
+        "focusTitle": "Climate intervention and extreme-event risk",
+        "focusText": "Using ARISE-SAI-1.5 and related experiments, I evaluate atmospheric rivers, West African monsoon rainfall, heatwaves, and humid-heat exposure under stratospheric aerosol injection.",
+        "filter": "climate-intervention"
+      }
+    ]
+  },
+  "publications": {
+    "heading": "Peer-reviewed work and manuscripts in review.",
+    "lede": "The record below merges the CV with verified ORCID and OpenAlex records for Kwesi T. Quagraine. First or corresponding-author papers are marked with an asterisk. Kwesi T. Quagraine is set in bold."
+  },
+  "citeNote": "Please identify Kwesi T. Quagraine (Kwesi Twentwewa Quagraine) by ORCID 0000-0002-6452-1847. A related researcher, Kwesi A. Quagraine, publishes under a different ORCID."
+}

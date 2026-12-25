@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kwesi T. Quagraine, Ph.D. · Atmospheric &amp; Climate Scientist</title>
+    <meta
+      name="description"
+      content="Kwesi T. Quagraine, Ph.D., Visiting Assistant Professor of Earth, Atmospheric, and Planetary Sciences at Purdue University."
+    />
+    <meta name="author" content="Kwesi T. Quagraine" />
+    <link rel="canonical" href="https://qwecitq.github.io/" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="#top"><span id="brand-name">Kwesi T. Quagraine</span> <span id="brand-kicker">EAPS · Purdue</span></a>
+        <nav aria-label="Primary">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li id="nav-news" hidden><a href="#news">News</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#teaching">Teaching</a></li>
+            <li><a href="#tools">Tools &amp; Service</a></li>
+            <li><a id="nav-cv" href="assets/cv/Quagraine_CV.pdf">CV</a></li>
+          </ul>
+        </nav>
+        <div class="nav-tools">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">◐</button>
+          <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <canvas id="streamlines" aria-hidden="true"></canvas>
+        <div class="wrap hero-grid">
+          <div>
+            <p class="kicker" id="hero-kicker">Atmospheric &amp; climate science</p>
+            <h1 id="hero-name">Kwesi T. Quagraine, Ph.D.</h1>
+            <p class="role" id="hero-title">Visiting Assistant Professor · Earth, Atmospheric, and Planetary Sciences · Purdue University</p>
+            <p class="mission" id="hero-mission"></p>
+            <div class="actions" id="hero-actions"></div>
+          </div>
+          <figure class="portrait" id="portrait">
+            <span class="monogram" id="portrait-monogram" aria-hidden="true">KTQ</span>
+            <figcaption id="portrait-caption">West Lafayette, Indiana</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">About</p>
+            <div>
+              <h2 id="about-heading"></h2>
+              <p class="lede" id="about-lede"></p>
+            </div>
+          </div>
+          <div class="about-grid">
+            <div class="prose" id="about-prose"></div>
+            <ol class="timeline" id="about-timeline"></ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="news" hidden>
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">News</p>
+            <div>
+              <h2 id="news-heading">Recent news and updates</h2>
+            </div>
+          </div>
+          <ol class="news-list" id="news-list"></ol>
+        </div>
+      </section>
+
+      <section class="section" id="research">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Research</p>
+            <div>
+              <h2 id="research-heading"></h2>
+              <p class="lede" id="research-lede"></p>
+            </div>
+          </div>
+
+          <div class="systems">
+            <div class="systems-panel">
+              <svg viewBox="0 0 640 280" role="img" aria-labelledby="systems-title systems-desc">
+                <title id="systems-title">Atmospheric scales and research systems</title>
+                <desc id="systems-desc">Interactive diagram linking mesoscale convective systems and tropical cyclones, atmospheric rivers, climate intervention, and AI weather-model evaluation.</desc>
+                <path class="flow" d="M40 150 C 120 70, 200 70, 280 140 S 430 220, 600 120" />
+                <path class="flow" d="M40 190 C 150 230, 250 90, 360 150 S 500 80, 610 170" />
+                <g class="node is-active" data-focus="convection" tabindex="0" role="button" aria-pressed="true">
+                  <rect x="28" y="36" width="150" height="54" rx="8" />
+                  <text x="103" y="58" text-anchor="middle">MCS &amp; tropical</text>
+                  <text x="103" y="74" text-anchor="middle">cyclones</text>
+                </g>
+                <g class="node" data-focus="rivers" tabindex="0" role="button" aria-pressed="false">
+                  <rect x="188" y="188" width="150" height="54" rx="8" />
+                  <text x="263" y="210" text-anchor="middle">Atmospheric</text>
+                  <text x="263" y="226" text-anchor="middle">rivers</text>
+                </g>
+                <g class="node" data-focus="intervention" tabindex="0" role="button" aria-pressed="false">
+                  <rect x="348" y="36" width="150" height="54" rx="8" />
+                  <text x="423" y="58" text-anchor="middle">Climate intervention</text>
+                  <text x="423" y="74" text-anchor="middle">SAI</text>
+                </g>
+                <g class="node" data-focus="ai" tabindex="0" role="button" aria-pressed="false">
+                  <rect x="468" y="188" width="150" height="54" rx="8" />
+                  <text x="543" y="210" text-anchor="middle">AI weather-model</text>
+                  <text x="543" y="226" text-anchor="middle">evaluation</text>
+                </g>
+              </svg>
+            </div>
+            <div class="systems-copy" id="systems-copy"></div>
+          </div>
+
+          <div class="questions" id="research-questions"></div>
+        </div>
+      </section>
+
+      <section class="section" id="publications">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Publications</p>
+            <div>
+              <h2 id="publications-heading"></h2>
+              <p class="lede" id="publications-lede"></p>
+            </div>
+          </div>
+          <div class="toolbar">
+            <div class="filters" id="filters" role="group" aria-label="Filter publications">
+              <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter" type="button" data-filter="first-author" aria-pressed="false">First Author</button>
+              <button class="filter" type="button" data-filter="atmospheric-rivers" aria-pressed="false">Atmospheric Rivers</button>
+              <button class="filter" type="button" data-filter="tropical-cyclones-mcs" aria-pressed="false">Tropical Cyclones &amp; MCS</button>
+              <button class="filter" type="button" data-filter="climate-intervention" aria-pressed="false">Climate Intervention</button>
+              <button class="filter" type="button" data-filter="ai-modeling" aria-pressed="false">AI &amp; Modeling</button>
+            </div>
+            <label class="visually-hidden" for="pub-search" style="position:absolute;left:-9999px;">Search publications</label>
+            <input class="search" id="pub-search" type="search" placeholder="Search title, author, journal, or DOI" />
+          </div>
+          <p class="pub-count" id="pub-count" aria-live="polite"></p>
+          <div class="pub-list" id="pub-list"></div>
+          <p class="sync-note" id="sync-note" hidden></p>
+        </div>
+      </section>
+
+      <section class="section" id="teaching">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Teaching</p>
+            <div>
+              <h2 id="teaching-heading"></h2>
+              <p class="lede" id="teaching-lede"></p>
+            </div>
+          </div>
+          <div class="teach-grid" id="teaching-panels"></div>
+        </div>
+      </section>
+
+      <section class="section" id="tools">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Tools &amp; Service</p>
+            <div>
+              <h2 id="tools-heading"></h2>
+              <p class="lede" id="tools-lede"></p>
+            </div>
+          </div>
+          <div class="tools-grid" id="tools-panels"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="kicker">Contact</p>
+          <p class="cite-note" id="footer-contact"></p>
+        </div>
+        <div>
+          <p class="kicker">How to cite / identify my work</p>
+          <p class="cite-note" id="footer-cite"></p>
+          <p class="footer-meta">Curriculum vitae: <a id="footer-cv" href="assets/cv/Quagraine_CV.pdf">PDF</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/streamlines.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

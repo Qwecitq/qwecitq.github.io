@@ -1,0 +1,73 @@
+{
+  "note": "Edit courses, mentoring, tools, and service here. Each panel is rendered as a card. Links are optional.",
+  "heading": "Instruction, mentorship, and open science.",
+  "lede": "Teaching spans large introductory climate courses and advanced synoptic and data-analysis laboratories.",
+  "panels": [
+    {
+      "title": "Purdue University · 2026–Present",
+      "items": [
+        "EAPS 360 — Great Issues in Climate Science",
+        "EAPS 431 — Synoptic Meteorology Laboratory",
+        "EAPS 433 — Synoptic/Weather Analysis",
+        "EAPS 507 — Advanced Earth Science Data Analysis, including Python, xarray, vectorization, and reproducible workflows",
+        "Spring 2027: EAPS 360, EAPS 434 — Weather Analysis and Forecasting, EAPS 432 — Synoptic Laboratory II, and research credits"
+      ]
+    },
+    {
+      "title": "Texas A&M, IU Bloomington, and KNUST",
+      "items": [
+        "Texas A&M, 2025–2026: Tropical Meteorology (about 28 students) and Weather and Climate (more than 120 students)",
+        "Indiana University Bloomington, 2021–2025: Weather and You (Fall 2024), Physical Meteorology and Climatology (Fall 2022), Extreme Weather (Fall 2021)",
+        "KNUST and OneQuantum Ghana, 2019–2022: FORTRAN, Python for climate applications, and introductory scientific computing; supported 108 upper-level students"
+      ]
+    },
+    {
+      "title": "Mentoring",
+      "items": [
+        "Mentor, ACIFER 2026 cohort, August–October 2026",
+        "Mentor, graduate students, Tropical Systems Group, Texas A&M University, 2025–present",
+        "Undergraduate research mentor, KNUST, 2021",
+        "Technical mentor on machine-learning analysis of aerosol optical depth over Ghana, published in PLOS Climate (2025)"
+      ]
+    },
+    {
+      "title": "Open computational practice",
+      "items": [
+        "Developer of ARCAT, a Python atmospheric-river categorization toolkit implementing the Ralph et al. scale",
+        "Python, xarray, NumPy, pandas, Matplotlib, Cartopy, NCL, R, Fortran 95, shell scripting, and CDO",
+        "Linux, high-performance computing, parallel workflows, and reproducible notebooks",
+        "Feature tracking, composites, satellite-image processing, and geospatial analysis"
+      ]
+    }
+  ],
+  "tools": {
+    "heading": "Software, models, and professional service.",
+    "lede": "The computational stack and service roles listed on the CV.",
+    "panels": [
+      {
+        "title": "ARCAT and analysis tools",
+        "items": [
+          {
+            "text": "ARCAT — Atmospheric River Categorization Toolkit",
+            "href": "https://pypi.org/project/arcat/0.1.0/"
+          },
+          {
+            "text": "github.com/Qwecitq/arcat",
+            "href": "https://github.com/Qwecitq/arcat"
+          },
+          "Models and datasets: MPAS-A, CESM2-WACCM6, UKESM1-1, ARISE-SAI-1.5, NVIDIA SFNO/HENS, ERA5 and related reanalysis, satellite and precipitation products"
+        ]
+      },
+      {
+        "title": "Service",
+        "items": [
+          "Oversight Committee Member, Exploring Climate Cooling, UK ARIA, May 2026–present",
+          "Editorial Board, IOP Environmental Research: Climate, March 2026–present",
+          "Reviewing Editor, Springer Nature, October 2025–present",
+          "Peer reviewer for JGR: Atmospheres, Geophysical Research Letters, npj Climate and Atmospheric Science, Weather and Climate Extremes, International Journal of Climatology, Environmental Research Letters, and Environmental Research: Climate",
+          "Member, Mesoamerica Affinity Group, Texas A&M University, 2025–present"
+        ]
+      }
+    ]
+  }
+}

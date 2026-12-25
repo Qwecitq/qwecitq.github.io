@@ -1,0 +1,601 @@
+{
+  "note": "Canonical CV publications for Kwesi T. Quagraine. The sync script never deletes these records. Edit this file only to correct the CV baseline.",
+  "publications": [
+    {
+      "id": "maria-pgw-2026",
+      "year": 2026,
+      "status": "accepted",
+      "title": "Assessing Hurricane Maria under pseudo-global warming using the Model for Prediction Across Scales-Atmosphere",
+      "authors": [
+        "Quagraine, K. T.",
+        "Ruiz Núñez, A.",
+        "Moon, Z. L.",
+        "Dougherty, E. M.",
+        "Núñez Ocasio, K. M."
+      ],
+      "firstAuthor": true,
+      "corresponding": false,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "venueNote": "Accepted; listed on the CV as under review",
+      "doi": null,
+      "preprintDoi": "10.22541/au.177032771.12156349/v1",
+      "tags": [
+        "first-author",
+        "tropical-cyclones-mcs",
+        "ai-modeling"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "hidaya-2026",
+      "year": 2026,
+      "status": "published",
+      "title": "Rare tropical cyclones: Tropical Cyclone Hidaya, a high-impact low-latitude event",
+      "authors": [
+        "Quagraine, K. T.",
+        "Poku, L. P."
+      ],
+      "firstAuthor": true,
+      "corresponding": true,
+      "journal": "Meteorological Applications",
+      "details": "33(5), e70235",
+      "doi": "10.1002/met.70235",
+      "tags": [
+        "first-author",
+        "tropical-cyclones-mcs"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "compound-mcs-lps-2026",
+      "year": 2026,
+      "status": "published",
+      "title": "Compound mesoscale convective systems and low-pressure systems in tropical monsoon regions: Assessing their meteorology and precipitation",
+      "authors": [
+        "Quagraine, K. T.",
+        "O'Brien, T. A.",
+        "Boos, W.",
+        "Neelin, J. D.",
+        "Tsai, W.-M.",
+        "Leung, L. R.",
+        "Ullrich, P. A.",
+        "Ahmed, F."
+      ],
+      "firstAuthor": true,
+      "corresponding": true,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "doi": "10.1029/2025JD046151",
+      "tags": [
+        "first-author",
+        "tropical-cyclones-mcs"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "richter-predictability-2026",
+      "year": 2026,
+      "status": "published",
+      "title": "Earth system predictability across time scales for a resilient society: A research community perspective",
+      "authors": [
+        "Richter, J. H.",
+        "Joseph, E.",
+        "Arcodia, M. C.",
+        "et al., including Quagraine, K. T."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Bulletin of the American Meteorological Society",
+      "doi": "10.1175/BAMS-D-24-0155.1",
+      "tags": [
+        "ai-modeling"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "maag-mpas-2026",
+      "year": 2026,
+      "status": "published",
+      "title": "Advancing weather and climate science in Mesoamerica and the Caribbean: A novel regional multiweek convection-permitting simulation",
+      "authors": [
+        "Núñez Ocasio, K. M.",
+        "Dougherty, E. M.",
+        "Xue, L.",
+        "Moon, Z. L.",
+        "Ruiz Núñez, A.",
+        "Morrison, M.",
+        "Quagraine, K. T.",
+        "et al."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Bulletin of the American Meteorological Society",
+      "details": "107(4), E836–E852",
+      "doi": "10.1175/BAMS-D-25-0023.1",
+      "tags": [
+        "tropical-cyclones-mcs",
+        "ai-modeling"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "siohp-index-2026",
+      "year": 2026,
+      "status": "published",
+      "title": "An index to characterize the South Indian Ocean high-pressure system and its variability",
+      "authors": [
+        "Quagraine, K. A.",
+        "Quagraine, K. T.",
+        "Nkrumah, F.",
+        "Tilmes, S.",
+        "Hewitson, B.",
+        "Tadross, M.",
+        "Klutse, N. A. B."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Atmospheric Science Letters",
+      "details": "27(8), e70056",
+      "doi": "10.1002/asl2.70056",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "sai-extremes-perspective-2026",
+      "year": 2026,
+      "status": "published",
+      "title": "Extreme events as an inadequately explored measure of solar geoengineering performance",
+      "authors": [
+        "Quagraine, K. A.",
+        "Tye, M. R.",
+        "Quagraine, K. T.",
+        "Lennard, C."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Environmental Research Communications",
+      "details": "8(9), 092501",
+      "doi": "10.1088/2515-7620/ae9f31",
+      "tags": [
+        "climate-intervention"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "fifa-heat-2026",
+      "year": 2026,
+      "status": "published",
+      "title": "Schedule-dependent heat exposure at United States host cities of the 2026 FIFA World Cup",
+      "authors": [
+        "Quagraine, K. A.",
+        "Quagraine, K. T.",
+        "Lennard, C."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Environmental Research Communications",
+      "doi": "10.1088/2515-7620/ae9139",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "arise-sai-ars-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Assessing changes in atmospheric rivers under stratospheric aerosol injection using ARISE-SAI-1.5",
+      "authors": [
+        "Quagraine, K. T.",
+        "O'Brien, T. A.",
+        "Quagraine, K. A.",
+        "Kravitz, B.",
+        "Tilmes, S."
+      ],
+      "firstAuthor": true,
+      "corresponding": true,
+      "journal": "Environmental Research: Climate",
+      "details": "4(2), 025016",
+      "doi": "10.1088/2752-5295/ade61a",
+      "tags": [
+        "first-author",
+        "atmospheric-rivers",
+        "climate-intervention"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "siohp-impact-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Assessing the impact of the South Indian Ocean high-pressure system using a novel index",
+      "authors": [
+        "Quagraine, K. T.",
+        "Quagraine, K. A.",
+        "Nkrumah, F.",
+        "Egbebiyi, T. S.",
+        "Klutse, N. A. B."
+      ],
+      "firstAuthor": true,
+      "corresponding": true,
+      "journal": "International Journal of Climatology",
+      "details": "45(12), e70031",
+      "doi": "10.1002/joc.70031",
+      "tags": [
+        "first-author"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "ar-composites-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Similarities in meteorological composites among different atmospheric river detection tools during landfall over western coastal North America",
+      "authors": [
+        "Quagraine, K. T.",
+        "O'Brien, T. A.",
+        "Zhou, Y."
+      ],
+      "firstAuthor": true,
+      "corresponding": true,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "details": "130(6), e2024JD042163",
+      "doi": "10.1029/2024JD042163",
+      "tags": [
+        "first-author",
+        "atmospheric-rivers"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "aod-ghana-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Machine learning-based assessment of aerosol optical depth over Ghana, West Africa using MODIS satellite data",
+      "authors": [
+        "Gilbert, J.",
+        "Aryee, J. N. A.",
+        "Adjei, M. J.",
+        "Mensah, C.",
+        "Quagraine, K. T."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "PLOS Climate",
+      "details": "4(8), e0000651",
+      "doi": "10.1371/journal.pclm.0000651",
+      "tags": [
+        "ai-modeling"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "sai-africa-precip-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Assessing the impact of stratospheric aerosol injection on precipitation extremes in Africa using the ARISE-SAI-1.5 dataset",
+      "authors": [
+        "Quagraine, K. A.",
+        "Tye, M. R.",
+        "Quagraine, K. T.",
+        "Tilmes, S.",
+        "Simpson, I. R.",
+        "Nkrumah, F.",
+        "Egbebiyi, T. S.",
+        "Odoulami, R. C.",
+        "Klutse, N. A. B."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Environmental Research: Climate",
+      "details": "4(3), 035006",
+      "doi": "10.1088/2752-5295/adee3c",
+      "tags": [
+        "climate-intervention"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "west-africa-heatwave-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Near-term heatwave risk in HighResMIP models across different temperature zones of West Africa",
+      "authors": [
+        "Danso, D. K.",
+        "Quagraine, K. T.",
+        "Akintomide, A. A.",
+        "Amekudzi, L. K.",
+        "Adeyeri, O. E."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Environmental Research: Climate",
+      "details": "4(2), 025006",
+      "doi": "10.1088/2752-5295/add31f",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "artmip-tier2-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Atmospheric river detection under changing seasonality and mean-state climate: ARTMIP Tier 2 paleoclimate experiments",
+      "authors": [
+        "Rush, W. D.",
+        "Lora, J. M.",
+        "Skinner, C. B.",
+        "Menemenlis, S. A.",
+        "Shields, C. A.",
+        "Ullrich, P. A.",
+        "et al.",
+        "Quagraine, K. T."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "details": "130(1), e2024JD042222",
+      "doi": "10.1029/2024JD042222",
+      "tags": [
+        "atmospheric-rivers"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "ar-width-2025",
+      "year": 2025,
+      "status": "published",
+      "title": "Response of atmospheric river width and intensity to aquaplanet warming: A detection-algorithm- and background-moisture-independent approach",
+      "authors": [
+        "Baek, S. H.",
+        "McClenny, E. E.",
+        "Ullrich, P. A.",
+        "Quagraine, K. T.",
+        "Collins, W. D."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "details": "130(13), e2025JD043367",
+      "doi": "10.1029/2025JD043367",
+      "tags": [
+        "atmospheric-rivers"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "sahp-index-2024",
+      "year": 2024,
+      "status": "published",
+      "title": "A simple subtropical high-pressure system index over the South Atlantic",
+      "authors": [
+        "Quagraine, K. A.",
+        "Hewitson, B.",
+        "Nkrumah, F.",
+        "Quagraine, K. T.",
+        "Egbebiyi, T. S."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Atmospheric Science Letters",
+      "details": "e1266",
+      "doi": "10.1002/asl.1266",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "west-africa-floods-2024",
+      "year": 2024,
+      "status": "published",
+      "title": "Quantifying climatic heavy-precipitation-induced floods in West Africa using multiple precipitation indices",
+      "authors": [
+        "Aryee, J. N. A.",
+        "Afrifa, F. O. T.",
+        "Agyapong, K. H.",
+        "Frimpong, N. G.",
+        "Quagraine, K. T.",
+        "Davies, P."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Scientific African",
+      "details": "e02309",
+      "doi": "10.1016/j.sciaf.2024.e02309",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "eastern-us-ars-2024",
+      "year": 2024,
+      "status": "published",
+      "title": "Atmospheric rivers in the eastern and midwestern United States associated with baroclinic waves",
+      "authors": [
+        "O'Brien, T. A.",
+        "Loring, B.",
+        "Dufek, A. S.",
+        "Islam, M. R.",
+        "Kamnani, D.",
+        "Quagraine, K. T.",
+        "Kirkpatrick, C."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Geophysical Research Letters",
+      "details": "51(8), e2023GL107236",
+      "doi": "10.1029/2023GL107236",
+      "tags": [
+        "atmospheric-rivers"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "highresmip-onset-2022",
+      "year": 2022,
+      "status": "published",
+      "title": "Performance of CMIP6 HighResMIP on the representation of onset and cessation of seasonal rainfall in southern West Africa",
+      "authors": [
+        "Nkrumah, F.",
+        "Quagraine, K. A.",
+        "Quagraine, K. T.",
+        "Wainwright, C.",
+        "Quenum, G. M. L. D.",
+        "Amankwah, A.",
+        "Klutse, N. A. B."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Atmosphere",
+      "details": "13, 999",
+      "doi": "10.3390/atmos13070999",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "cmip6-wam-extremes-2021",
+      "year": 2021,
+      "status": "published",
+      "title": "Climatic analysis of summer monsoon extreme precipitation events over West Africa in CMIP6 simulations",
+      "authors": [
+        "Klutse, N. A. B.",
+        "Quagraine, K. A.",
+        "Nkrumah, F.",
+        "Quagraine, K. T.",
+        "Berkoh-Oforiwaa, R.",
+        "Dzrobi, J. F.",
+        "Sylla, M. B."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Earth Systems and Environment",
+      "doi": "10.1007/s41748-021-00203-y",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "wam-reanalysis-2020",
+      "year": 2020,
+      "status": "published",
+      "title": "West African summer monsoon precipitation variability as represented by reanalysis datasets",
+      "authors": [
+        "Quagraine, K. A.",
+        "Nkrumah, F.",
+        "Klein, C.",
+        "Klutse, N. A. B.",
+        "Quagraine, K. T."
+      ],
+      "firstAuthor": false,
+      "corresponding": false,
+      "journal": "Climate",
+      "details": "8(10), 111",
+      "doi": "10.3390/cli8100111",
+      "tags": [],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "sai-wam-review",
+      "year": 2026,
+      "status": "under-review",
+      "title": "High-latitude, low-altitude stratospheric aerosol injection reshapes West African monsoon rainfall and associated dynamics",
+      "authors": [
+        "Quagraine, K. T.",
+        "Quagraine, K. A.",
+        "Akalanyabah, E.",
+        "Nkrumah, F.",
+        "Klutse, N. A. B."
+      ],
+      "firstAuthor": true,
+      "corresponding": false,
+      "journal": "Under review",
+      "doi": null,
+      "tags": [
+        "first-author",
+        "climate-intervention"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "ghana-may-2025-review",
+      "year": 2026,
+      "status": "under-review",
+      "title": "Assessing summer extreme rainfall over Ghana: The May 2025 extreme rainfall and flooding event",
+      "authors": [
+        "Quagraine, K. T.",
+        "Núñez Ocasio, K. M.",
+        "Moon, Z. L."
+      ],
+      "firstAuthor": true,
+      "corresponding": false,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "venueNote": "Under review",
+      "doi": null,
+      "tags": [
+        "first-author",
+        "tropical-cyclones-mcs"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "hens-heatwaves-review",
+      "year": 2026,
+      "status": "under-review",
+      "title": "Huge-ensemble AI-weather prediction of the July 2023 North African heatwaves over Algiers, Biskra, and Tunis using SFNO HENS",
+      "authors": [
+        "Quagraine, K. T.",
+        "et al."
+      ],
+      "firstAuthor": true,
+      "corresponding": false,
+      "journal": "Under review",
+      "doi": null,
+      "preprintDoi": "10.22541/au.176599423.36287665/v1",
+      "tags": [
+        "first-author",
+        "ai-modeling"
+      ],
+      "source": "cv",
+      "cv": true
+    },
+    {
+      "id": "hens-ars-review",
+      "year": 2026,
+      "status": "under-review",
+      "title": "Predictability of extreme atmospheric rivers in AI-generated huge ensembles, with emphasis on lead time, event detection, and ensemble uncertainty",
+      "authors": [
+        "Quagraine, K. T.",
+        "et al."
+      ],
+      "firstAuthor": true,
+      "corresponding": false,
+      "journal": "Under review",
+      "doi": null,
+      "tags": [
+        "first-author",
+        "atmospheric-rivers",
+        "ai-modeling"
+      ],
+      "source": "cv",
+      "cv": true
+    }
+  ],
+  "source": "cv"
+}

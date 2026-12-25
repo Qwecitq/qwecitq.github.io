@@ -1,0 +1,5 @@
+{
+  "note": "Manual papers, preprints, tags, and highlights. The ORCID/OpenAlex sync never deletes these entries and never overwrites their custom tags, first-author flags, corresponding-author flags, or highlight fields. Match an existing record by doi, preprintDoi, id, or title.",
+  "publications": [],
+  "overrides": []
+}

@@ -1,0 +1,76 @@
+{
+  "added": [
+    "Spatial and Temporal Rainfall Patterns in the Little Dry Season Over the Guinea Coast: Case Assessment of Historical Observations, Associated Drivers and Future Projections",
+    "HIGH-IMPACT WEATHER (HIW) FORECASTING IN GHANA: CHALLENGES AND PROSPECTS OF THE NOWCASTING SATELLITE FACILITY (NWCSAF) FOR IMPROVED EARLY WARNING AND DECISION-MAKING",
+    "Moisture ELevated Temperature (MELT) index: A novel index to capture dry and humid heatwaves",
+    "Co‐Occurring Weather Systems Vary by Atmospheric River Scale Across the United States",
+    "Impacts of solar climate intervention on extreme climate events: recent advances, opportunities and challenges",
+    "Rainfall Onset, Rainfall Cessation, Agro-Climatic Zones in Ghana, Rainfall in Ghana"
+  ],
+  "rejected": [
+    {
+      "doi": "10.5281/zenodo.18363726",
+      "reason": "skipped-type:dataset",
+      "title": "Extreme events as an inadequately explored measure of solar geoengineering performance - Data and Systematic Review"
+    },
+    {
+      "doi": "10.1007/s00484-025-02988-3",
+      "reason": "skipped-type:erratum",
+      "title": "Publisher Correction to: Quantifying intra-urban socio-economic and environmental vulnerability to extreme heat events in Johannesburg, South Africa"
+    },
+    {
+      "doi": "10.5194/egusphere-2025-1574-ac1",
+      "reason": "skipped-type:peer-review",
+      "title": "Reply on RC2"
+    },
+    {
+      "doi": "10.5194/egusphere-2025-1574-ac3",
+      "reason": "skipped-type:peer-review",
+      "title": "Reply on CC1"
+    },
+    {
+      "doi": "10.5194/egusphere-2025-1574-ac2",
+      "reason": "skipped-type:peer-review",
+      "title": "Reply on RC1"
+    },
+    {
+      "doi": "10.5281/zenodo.17546564",
+      "reason": "skipped-type:dataset",
+      "title": "Huge Ensembles Heatwave Forecasting over North Africa: Case Study of 3 Low-Likelihood, High-Impact Events -- Data and Code"
+    },
+    {
+      "doi": "10.5281/zenodo.18624778",
+      "reason": "skipped-type:software",
+      "title": "Qwecitq/arcat: ARCaT v0.1.0"
+    },
+    {
+      "doi": "10.5281/zenodo.18175852",
+      "reason": "skipped-type:article",
+      "title": "Hurricane Maria under the lens of the Model for Prediction Across Scales-Atmosphere (MPAS-A) and Pseudo-Global Warming"
+    },
+    {
+      "doi": "10.5281/zenodo.21250589",
+      "reason": "skipped-type:article",
+      "title": "Schedule-dependent heat exposure at United States host cities of the 2026 FIFA World Cup"
+    },
+    {
+      "doi": "10.1007/s00484-025-02971-y",
+      "reason": "orcid-claim-not-confirmed",
+      "title": "Quantifying intra-urban socio-economic and environmental vulnerability to extreme heat events in Johannesburg, South Africa"
+    },
+    {
+      "doi": "10.1007/s00484-025-02988-3",
+      "reason": "skipped-type:erratum",
+      "title": "Publisher Correction to: Quantifying intra-urban socio-economic and environmental vulnerability to extreme heat events in Johannesburg, South Africa"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-5638179/v1",
+      "reason": "orcid-claim-not-confirmed",
+      "title": "Quantifying intra-urban socio-economic and environmental vulnerability to extreme heat events in Johannesburg, South Africa"
+    }
+  ],
+  "recordCount": 32,
+  "cvCount": 26,
+  "orcidClaimedDois": 32,
+  "openalexWorks": 39
+}
