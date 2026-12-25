@@ -15,8 +15,8 @@
   "orcid": "0000-0002-6452-1847",
   "github": "https://github.com/Qwecitq",
   "cvPath": "assets/cv/Quagraine_CV.pdf",
-  "headshot": null,
-  "headshotAlt": "Portrait of Kwesi T. Quagraine",
+  "headshot": "assets/img/headshot.jpg",
+  "headshotAlt": "Kwesi T. Quagraine, Ph.D.",
   "headshotNote": "Set headshot to assets/img/headshot.jpg after saving that file. Leave null, or keep the path if the file is missing, to show the KTQ monogram.",
   "monogram": "KTQ",
   "about": {
