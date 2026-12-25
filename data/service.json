@@ -1,0 +1,111 @@
+{
+  "note": "Service and leadership for Kwesi T. Quagraine. Add a new object to the relevant group. Keep software and datasets in data/tools.json. ARTMIP is a research collaboration, not a listed service role.",
+  "heading": "Service and leadership",
+  "lede": "Policy oversight, editorial work, peer review, mentoring, and community roles drawn from the CV and verified public listings.",
+  "groups": [
+    {
+      "title": "Policy and advisory",
+      "items": [
+        {
+          "role": "Oversight Committee Member",
+          "organization": "Exploring Climate Cooling, UK Advanced Research and Invention Agency (ARIA)",
+          "dates": "May 2026–present",
+          "detail": "Independent scientific oversight and strategic guidance for climate intervention research.",
+          "href": "https://www.aria.org.uk/opportunity-spaces/future-proofing-our-climate-and-weather/exploring-climate-cooling/oversight-and-governance"
+        }
+      ]
+    },
+    {
+      "title": "Editorial roles and peer review",
+      "items": [
+        {
+          "role": "Editorial Board, Data Editorial Board Member",
+          "organization": "IOP Environmental Research: Climate",
+          "dates": "March 2026–present",
+          "href": "https://publishingsupport.iopscience.iop.org/journals/environmental-research-climate/editorial-board/"
+        },
+        {
+          "role": "Reviewing Editor",
+          "organization": "Springer Nature",
+          "dates": "October 2025–present"
+        },
+        {
+          "role": "Peer reviewer",
+          "organization": "JGR: Atmospheres; Geophysical Research Letters; npj Climate and Atmospheric Science; Weather and Climate Extremes; International Journal of Climatology; Environmental Research Letters; Environmental Research: Climate"
+        },
+        {
+          "role": "Peer review recorded on ORCID",
+          "organization": "American Geophysical Union (3 reviews, 2024); Clarivate/Web of Science (4 reviews, 2025); Elsevier (1 review, 2025); American Meteorological Society (1 review, 2025); Springer Nature (1 review, 2026)",
+          "dates": "2024–2026",
+          "href": "https://orcid.org/0000-0002-6452-1847"
+        }
+      ]
+    },
+    {
+      "title": "Mentoring",
+      "items": [
+        {
+          "role": "Mentor, ACIFER 2026 cohort",
+          "dates": "August 2026–October 2026",
+          "detail": "Led sessions on proposal and policy-brief development, publication planning, reproducible analysis, scientific communication, and final research pitches."
+        },
+        {
+          "role": "Mentor, graduate students, Tropical Systems Group",
+          "organization": "Texas A&M University",
+          "dates": "2025–present"
+        },
+        {
+          "role": "Undergraduate research mentor",
+          "organization": "KNUST",
+          "dates": "2021",
+          "detail": "Supported research design, data analysis, visualization, and interpretation."
+        },
+        {
+          "role": "Technical mentor, machine-learning analysis of aerosol optical depth over Ghana",
+          "dates": "2025",
+          "detail": "Work published in PLOS Climate (2025)."
+        }
+      ]
+    },
+    {
+      "title": "Community and outreach",
+      "items": [
+        {
+          "role": "Member",
+          "organization": "Mesoamerica Affinity Group, Texas A&M University",
+          "dates": "2025–present"
+        },
+        {
+          "role": "Science volunteer",
+          "organization": "Indiana University Solar Geoengineering Conference",
+          "dates": "2024"
+        },
+        {
+          "role": "Climate-engineering outreach volunteer",
+          "organization": "Bloomington High School South",
+          "dates": "2024"
+        },
+        {
+          "role": "Science Fest volunteer",
+          "organization": "Indiana University Department of Earth and Atmospheric Sciences",
+          "dates": "2022, 2024"
+        },
+        {
+          "role": "National Service to Ghana",
+          "organization": "Kwame Nkrumah University of Science and Technology",
+          "dates": "2020–2021"
+        }
+      ]
+    },
+    {
+      "title": "Research collaborations",
+      "items": [
+        {
+          "role": "Collaborator",
+          "organization": "ARTMIP, CASCADE, RGMA, and GCRF African-SWIFT",
+          "detail": "ARTMIP work diagnoses physical consistency, predictability, and climate sensitivity of atmospheric rivers across detection methods, paleoclimate experiments, and intervention scenarios. These are research collaborations, not listed committee offices."
+        }
+      ]
+    }
+  ]
+}

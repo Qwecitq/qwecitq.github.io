@@ -1,5 +1,246 @@
 {
-  "note": "Optional Recent News & Updates. Leave items empty to hide the section. Add only real, dated items. The site shows this section automatically when items is non-empty.",
-  "heading": "Recent news and updates",
-  "items": []
+  "note": "Verified news, appointments, and talks for Kwesi T. Quagraine. Add a new object to items or conferences. Leave url null when no public page is verified. Do not add items about Kwesi A. Quagraine (ORCID 0000-0002-7887-6040).",
+  "heading": "News, talks, and appointments",
+  "items": [
+    {
+      "date": "2026-11-04",
+      "category": "Appointment",
+      "title": "Purdue EAPS welcomes visiting assistant professor Kwesi Twentwewa Quagraine",
+      "summary": "Purdue EAPS announced that he joined as Visiting Assistant Professor in Fall 2026, describing research on extreme rainfall, flooding, and heat, and listing courses EAPS 360, 431, 433, and 507.",
+      "href": "https://www.eaps.purdue.edu/news/articles/2026/1104-quargaine.html"
+    },
+    {
+      "date": "2026-10-19",
+      "category": "Publication",
+      "title": "Co-author: Impacts of solar climate intervention on extreme climate events",
+      "summary": "Co-authored Bulletin of the American Meteorological Society paper on recent advances, opportunities, and challenges in climate-intervention impacts on extremes.",
+      "href": "https://doi.org/10.1175/bams-d-26-0327.1"
+    },
+    {
+      "date": "2026-09-18",
+      "category": "Publication",
+      "title": "Co-author: Co-occurring weather systems vary by atmospheric river scale across the United States",
+      "summary": "Co-authored Geophysical Research Letters paper led by Diya Kamnani and Travis A. O'Brien.",
+      "href": "https://doi.org/10.1029/2026GL123975"
+    },
+    {
+      "date": "2026-09",
+      "category": "Talk",
+      "title": "Invited speaker, ACIFER 2026 seminar",
+      "summary": "Invited seminar speaker for the African Climate Intervention Fellowship for Early-Career Researchers 2026 cohort, which he also mentors.",
+      "href": null
+    },
+    {
+      "date": "2026-08-31",
+      "category": "Publication",
+      "title": "First author: Rare tropical cyclones — Tropical Cyclone Hidaya",
+      "summary": "First- and corresponding-author paper in Meteorological Applications on a high-impact low-latitude tropical cyclone.",
+      "href": "https://doi.org/10.1002/met.70235"
+    },
+    {
+      "date": "2026-08-26",
+      "category": "Talk",
+      "title": "Emerging Climate Frontiers session: SRM and Africa's Climate Future",
+      "summary": "Online session with Dr. Kwesi T. Quagraine on what current solar radiation modification research says about Africa's climate, rainfall, agriculture, and ecosystems.",
+      "href": "https://x.com/ecfrontiers/status/2090725597945192831"
+    },
+    {
+      "date": "2026-05-14",
+      "category": "Publication",
+      "title": "First author: Compound mesoscale convective systems and low-pressure systems in tropical monsoon regions",
+      "summary": "First- and corresponding-author paper in JGR: Atmospheres.",
+      "href": "https://doi.org/10.1029/2025JD046151"
+    },
+    {
+      "date": "2026-05",
+      "category": "Appointment",
+      "title": "Oversight Committee Member, UK ARIA Exploring Climate Cooling",
+      "summary": "Joined the independent oversight committee providing scientific oversight and strategic guidance for ARIA's climate intervention research programme.",
+      "href": "https://www.aria.org.uk/opportunity-spaces/future-proofing-our-climate-and-weather/exploring-climate-cooling/oversight-and-governance"
+    },
+    {
+      "date": "2026-03",
+      "category": "Appointment",
+      "title": "Editorial Board, IOP Environmental Research: Climate",
+      "summary": "Joined the editorial board, listed as a Data Editorial Board Member.",
+      "href": "https://publishingsupport.iopscience.iop.org/journals/environmental-research-climate/editorial-board/"
+    },
+    {
+      "date": "2026-02-12",
+      "category": "Software",
+      "title": "Released ARCaT v0.1.0, the Atmospheric River Categorization Toolkit",
+      "summary": "First public release of the Python toolkit that categorizes atmospheric-river events on the Ralph et al. scale.",
+      "href": "https://github.com/Qwecitq/arcat"
+    },
+    {
+      "date": "2026",
+      "category": "Award",
+      "title": "FNIPES Fellow, Institute of STEM Innovation and Excellence Fellow, and NIPES Award of Excellence",
+      "summary": "Fellow, National Institute of Professional Engineers and Scientists, 2026–present; Fellow, Institute of STEM Innovation and Excellence, 2026–present; Award of Excellence in Environmental Sustainability and Climate Change Mitigation, 2026.",
+      "href": null
+    },
+    {
+      "date": "2025-10",
+      "category": "Appointment",
+      "title": "Reviewing Editor, Springer Nature",
+      "summary": "Reviewing Editor since October 2025.",
+      "href": null
+    },
+    {
+      "date": "2025-07-20",
+      "category": "Media",
+      "title": "Citi Newsroom feature: The Climate fix and the Rivers of the Sky",
+      "summary": "Feature on the Environmental Research: Climate study of atmospheric rivers under stratospheric aerosol injection.",
+      "href": "https://citinewsroom.com/2025/07/dr-kwesi-t-quagraine-the-climate-fix-and-the-rivers-of-the-sky/"
+    },
+    {
+      "date": "2025-07-06",
+      "category": "Publication",
+      "title": "First author: Assessing the impact of the South Indian Ocean high-pressure system using a novel index",
+      "summary": "First- and corresponding-author paper in the International Journal of Climatology.",
+      "href": "https://doi.org/10.1002/joc.70031"
+    },
+    {
+      "date": "2025-06-27",
+      "category": "Publication",
+      "title": "First author: Assessing changes in atmospheric rivers under stratospheric aerosol injection using ARISE-SAI-1.5",
+      "summary": "First- and corresponding-author paper in Environmental Research: Climate.",
+      "href": "https://doi.org/10.1088/2752-5295/ade61a"
+    },
+    {
+      "date": "2025",
+      "category": "Award",
+      "title": "Parke Graduate Fellowship in Geological Sciences, Indiana University Bloomington",
+      "summary": "Graduate fellowship awarded in 2025.",
+      "href": null
+    }
+  ],
+  "conferences": [
+    {
+      "date": "2026",
+      "role": "Invited speaker",
+      "title": "Frontier Climate Technologies Short Course, University of Cape Coast and Emerging Climate Frontiers",
+      "summary": "Invited speaker.",
+      "href": null
+    },
+    {
+      "date": "2026",
+      "role": "Invited presentation",
+      "title": "Workshop on High- and Ultra-High-Resolution Modeling of the Earth System, Texas A&M University",
+      "summary": "Invited presentation.",
+      "href": null
+    },
+    {
+      "date": "2026",
+      "role": "Invited presentation",
+      "title": "University of Texas Institute for Geophysics: Solar Climate Intervention Impacts on Extremes",
+      "summary": "Invited presentation on solar climate intervention impacts on extremes.",
+      "href": null
+    },
+    {
+      "date": "2026",
+      "role": "Invited presentation",
+      "title": "International Moisture Recycling Research Network",
+      "summary": "Invited presentation.",
+      "href": null
+    },
+    {
+      "date": "2026-09",
+      "role": "Invited speaker",
+      "title": "ACIFER 2026 seminar, Emerging Climate Frontiers",
+      "summary": "Invited seminar speaker for the ACIFER 2026 cohort.",
+      "href": null
+    },
+    {
+      "date": "2026-08-26",
+      "role": "Invited speaker",
+      "title": "SRM and Africa's Climate Future: What Does the Science Tell Us?",
+      "summary": "Emerging Climate Frontiers online session.",
+      "href": "https://x.com/ecfrontiers/status/2090725597945192831"
+    },
+    {
+      "date": "2025",
+      "role": "Invited lecture",
+      "title": "Physics Society of Kenya: Atmospheric-River Model Evaluation, Tracking, Change, and Impacts Under Climate Change and Solar Geoengineering",
+      "summary": "Invited lecture.",
+      "href": null
+    },
+    {
+      "date": "2025",
+      "role": "Invited lecture",
+      "title": "KNUST Colloquium Series: Mesoscale Convective Systems and Low-Pressure Systems",
+      "summary": "Invited lecture.",
+      "href": null
+    },
+    {
+      "date": "2025-07",
+      "role": "Presenter",
+      "title": "NCAR/UCAR CELCIUS Graduate Visitor cohort, MMM seminar",
+      "summary": "CELCIUS Graduate Visitor at NSF NCAR/UCAR and presenter in the MMM seminar.",
+      "href": null
+    },
+    {
+      "date": "2025-06-10",
+      "role": "Oral presentation",
+      "title": "CESM Workshop 2025: How do Atmospheric Rivers change under a warmer climate versus a climate engineered climate?",
+      "summary": "Oral talk in the Climate Variability and Change Working Group session, Boulder, Colorado. Also presented a poster on dynamical downscaling of CESM-SAI datasets.",
+      "href": "https://www.cesm.ucar.edu/events/475/agenda"
+    },
+    {
+      "date": "2024-12",
+      "role": "Presenter",
+      "title": "AGU Fall Meeting 2024: Similarities in Synoptic-Scale Meteorology for Atmospheric-River Detectors over the Western United States",
+      "summary": "Presenter.",
+      "href": null
+    },
+    {
+      "date": "2024-06-25",
+      "role": "Oral presentation",
+      "title": "IARC 2024: Similarities in Large Scale Meteorological Patterns Associated with Atmospheric River Detection Tools during landfall along the West CONUS",
+      "summary": "In-person oral presentation, abstract 87, Scripps UC San Diego. Program title used here; the CV lists a different short title for the same meeting.",
+      "href": "https://web.archive.org/web/20260317145724/https://cw3e.ucsd.edu/wp-content/uploads/IARC2024/IARC2024-Program.pdf"
+    },
+    {
+      "date": "2023-10",
+      "role": "Presenter",
+      "title": "World Climate Research Programme Open Science Conference 2023",
+      "summary": "Presenter.",
+      "href": null
+    },
+    {
+      "date": "2022-12",
+      "role": "Presenter",
+      "title": "AGU Fall Meeting 2022: Intercomparison of Atmospheric River Detectors to Analyze Differences in Meteorological Phenomena",
+      "summary": "Presenter. CV title: Assessing Atmospheric-River Detectors to Determine Underlying Phenomena.",
+      "href": "https://agu.confex.com/agu/fm22/webprogrampreliminary/Paper1110515.html"
+    },
+    {
+      "date": "2022-09",
+      "role": "Participant",
+      "title": "Midwest Climate Conference",
+      "summary": "Listed on the CV as a participant.",
+      "href": null
+    },
+    {
+      "date": "2022-05",
+      "role": "Participant",
+      "title": "Clemson Interdisciplinary Workshop on Weather and Climate Extremes",
+      "summary": "Listed on the CV as a participant.",
+      "href": null
+    },
+    {
+      "date": "2022",
+      "role": "Participant",
+      "title": "International Atmospheric Rivers Conference 2022",
+      "summary": "Listed on the CV as a participant.",
+      "href": null
+    },
+    {
+      "date": "2021-12",
+      "role": "Presenter",
+      "title": "AGU Fall Meeting 2021: Quantifying Climate Change over West Africa: Temperature Variability and Extremes",
+      "summary": "Presenter.",
+      "href": null
+    }
+  ]
 }

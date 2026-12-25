@@ -2,7 +2,9 @@
 
 Static personal site for **Kwesi T. Quagraine, Ph.D.**, intended for GitHub Pages at [https://qwecitq.github.io](https://qwecitq.github.io) from the repository `Qwecitq/qwecitq.github.io`.
 
-The site is plain HTML, CSS, and JavaScript. Editable content lives in `data/*.json`. There is no front-end build step.
+The site is a multi-page static academic website in plain HTML, CSS, and JavaScript. Editable content lives in `data/*.json`. There is no front-end build step.
+
+Pages: `index.html`, `research.html`, `publications.html`, `teaching.html`, `tools.html`, `service.html`, and `news.html`.
 
 ## Preview locally
 
@@ -22,9 +24,11 @@ Most updates are a single JSON edit. Refresh the page after saving.
 2. In `data/profile.json`, set `"headshot": "assets/img/headshot.jpg"`.
 3. Refresh the page. If the path is empty or the file is missing, the hero keeps the KTQ monogram.
 
-### Add news
+### Add news, media, tools, or service
 
-Open `data/news.json` and add an item:
+Open `data/news.json`, `data/media.json`, `data/tools.json`, or `data/service.json` and add one object. Refresh the matching page after saving.
+
+News items still use this shape:
 
 ```json
 {

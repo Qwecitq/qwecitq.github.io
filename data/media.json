@@ -1,0 +1,39 @@
+{
+  "note": "Verified media, interviews, and writing about Kwesi T. Quagraine. Add a future interview or blog post as one object in items. Do not add coverage of Kwesi A. Quagraine (ORCID 0000-0002-7887-6040).",
+  "heading": "Media and writing",
+  "lede": "Selected verified interviews, profiles, and public sessions. No authored blog posts were verified at the time of compilation.",
+  "items": [
+    {
+      "date": "2026-11-04",
+      "outlet": "Purdue University EAPS",
+      "type": "University news spotlight",
+      "title": "Purdue EAPS welcomes visiting assistant professor Kwesi Twentwewa Quagraine",
+      "summary": "Welcome profile covering research on extreme rainfall, flooding, and heat, the path from Texas A&M and IU Bloomington, collaborations with NCAR and Lawrence Berkeley National Laboratory, Purdue courses, and roots in Cape Coast, Ghana.",
+      "href": "https://www.eaps.purdue.edu/news/articles/2026/1104-quargaine.html"
+    },
+    {
+      "date": "2026-08",
+      "outlet": "Emerging Climate Frontiers",
+      "type": "Public session announcement",
+      "title": "SRM and Africa's Climate Future: What Does the Science Tell Us?",
+      "summary": "Announcement of a 26 August session with Dr. Kwesi T. Quagraine on current SRM research and Africa's climate, rainfall, agriculture, and ecosystems.",
+      "href": "https://x.com/ecfrontiers/status/2090725597945192831"
+    },
+    {
+      "date": "2025-07-20",
+      "outlet": "Citi Newsroom",
+      "type": "Press feature / interview",
+      "title": "Dr. Kwesi T. Quagraine: \"The Climate fix\" and the \"Rivers of the Sky\"",
+      "summary": "Feature by Emmanuel Owusu on the ARISE-SAI-1.5 atmospheric-river study in Environmental Research: Climate, including regional equity and African representation in geoengineering decisions.",
+      "href": "https://citinewsroom.com/2025/07/dr-kwesi-t-quagraine-the-climate-fix-and-the-rivers-of-the-sky/"
+    },
+    {
+      "date": null,
+      "outlet": "Purdue EAPS",
+      "type": "Institutional profile",
+      "title": "Kwesi Twentwewa Quagraine, Visiting Assistant Professor",
+      "summary": "Faculty profile listing research interests, education, and work with Travis O'Brien's lab, RGMA, CASCADE, and ARTMIP.",
+      "href": "https://www.eaps.purdue.edu/people/profile/ktquagra.html"
+    }
+  ]
+}

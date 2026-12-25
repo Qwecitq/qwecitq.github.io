@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import sys
 import time
@@ -538,6 +539,140 @@ def summarize_citations(verified_online: list[dict], catalog: list[dict]) -> dic
     }
 
 
+HIGH_IMPACT_VENUE_TOKENS = (
+    "nature",
+    "science",
+    "journal of geophysical research",
+    "geophysical research letters",
+    "journal of climate",
+    "bulletin of the american meteorological society",
+    "environmental research letters",
+    "environmental research: climate",
+    "environmental research climate",
+    "npj climate",
+    "weather and climate extremes",
+    "international journal of climatology",
+    "meteorological applications",
+)
+
+METRIC_DESCRIPTION = (
+    "For each year with first-author work, the homepage shows the single highest-scoring "
+    "Kwesi T. Quagraine first-author paper. The score adds four transparent parts: "
+    "normalized citation impact log1p(cited_by_count)/log1p(100); citation velocity "
+    "cited_by_count / max(1, current_year - year + 1); a venue tier that ranks high-impact "
+    "Earth and climate journals above other peer-reviewed articles, then accepted manuscripts, "
+    "then preprints or datasets; and a completeness bonus for a DOI, open-access PDF, and "
+    "published or accepted status. Ties break by score, then citations, then title."
+)
+
+
+def is_first_author_record(record: dict) -> bool:
+    if record.get("firstAuthor") is True:
+        return True
+    authors = record.get("authors") or []
+    if not authors:
+        return False
+    first = authors[0]
+    return is_kwesi_t_name(first) or str(first).startswith("Quagraine, K. T.")
+
+
+def venue_tier(record: dict) -> tuple[float, str]:
+    status = (record.get("status") or "").lower()
+    journal = (record.get("journal") or "").lower()
+    if status in {"dataset", "software"} or "zenodo" in journal:
+        return 0.15, "dataset-or-software"
+    if status == "preprint":
+        return 0.35, "preprint"
+    if status == "under-review":
+        return 0.5, "under-review"
+    if status == "accepted":
+        return 0.75, "accepted-manuscript"
+    if any(token in journal for token in HIGH_IMPACT_VENUE_TOKENS):
+        return 1.0, "high-impact-earth-climate-journal"
+    if status == "published" or record.get("doi"):
+        return 0.7, "peer-reviewed-journal"
+    return 0.4, "other"
+
+
+def relevance_breakdown(record: dict, current_year: int) -> dict:
+    cites = citation_count_of(record) or 0
+    year = int(record.get("year") or current_year)
+    age_years = max(1, current_year - year + 1)
+    citation_impact = math.log1p(cites) / math.log1p(100)
+    citation_velocity = cites / age_years
+    venue_score, venue_label = venue_tier(record)
+    completeness = 0.0
+    completeness_parts = []
+    if record.get("doi") or record.get("preprintDoi"):
+        completeness += 0.15
+        completeness_parts.append("doi")
+    if record.get("oaPdf"):
+        completeness += 0.1
+        completeness_parts.append("open-access")
+    if (record.get("status") or "") in {"published", "accepted"}:
+        completeness += 0.1
+        completeness_parts.append("published-or-accepted")
+    score = citation_impact + citation_velocity + venue_score + completeness
+    return {
+        "cited_by_count": cites,
+        "age_years": age_years,
+        "citation_impact": round(citation_impact, 4),
+        "citation_velocity": round(citation_velocity, 4),
+        "venue_tier": venue_label,
+        "venue_score": venue_score,
+        "completeness_bonus": round(completeness, 4),
+        "completeness_parts": completeness_parts,
+        "relevance_score": round(score, 4),
+    }
+
+
+def select_homepage_first_author_by_year(catalog: list[dict], current_year: int | None = None) -> dict:
+    year_now = current_year or datetime.now(timezone.utc).year
+    grouped: dict[int, list[dict]] = {}
+    for record in catalog:
+        if not is_first_author_record(record):
+            continue
+        year = record.get("year")
+        if not year:
+            continue
+        breakdown = relevance_breakdown(record, year_now)
+        grouped.setdefault(int(year), []).append(
+            {
+                "id": record.get("id"),
+                "year": int(year),
+                "title": record.get("title"),
+                "journal": record.get("journal"),
+                "status": record.get("status"),
+                "doi": record.get("doi") or record.get("preprintDoi"),
+                "cited_by_count": breakdown["cited_by_count"],
+                "firstAuthor": True,
+                "corresponding": bool(record.get("corresponding")),
+                "relevance_score": breakdown["relevance_score"],
+                "relevance_breakdown": breakdown,
+            }
+        )
+
+    selected = []
+    for year in sorted(grouped, reverse=True):
+        ranked = sorted(
+            grouped[year],
+            key=lambda item: (
+                item["relevance_score"],
+                item["cited_by_count"],
+                item.get("title") or "",
+            ),
+            reverse=True,
+        )
+        winner = dict(ranked[0])
+        winner["candidates_considered"] = len(ranked)
+        selected.append(winner)
+    return {
+        "metric_description": METRIC_DESCRIPTION,
+        "current_year": year_now,
+        "years": selected,
+    }
+
+
 def comparable(payload: dict) -> dict:
     clone = json.loads(json.dumps(payload))
     clone.pop("last_synced", None)
@@ -653,6 +788,7 @@ def build_catalog(dry_run: bool = False) -> dict:
             "recordCount": len(catalog),
         },
         "summary": summarize_citations(verified_online, catalog),
+        "homepage_first_author_by_year": select_homepage_first_author_by_year(catalog),
         "publications": catalog,
     }
 
@@ -664,6 +800,10 @@ def build_catalog(dry_run: bool = False) -> dict:
         "orcidClaimedDois": len(claimed_dois),
         "openalexWorks": len(openalex_works),
         "totalCitations": payload["summary"]["total_citations"],
+        "homepageFirstAuthorYears": [
+            {"year": item["year"], "title": item["title"], "score": item["relevance_score"]}
+            for item in payload["homepage_first_author_by_year"]["years"]
+        ],
     }
     if dry_run:
         print(json.dumps(report, indent=2))

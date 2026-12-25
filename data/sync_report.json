@@ -73,5 +73,17 @@
   "cvCount": 26,
   "orcidClaimedDois": 32,
   "openalexWorks": 39,
-  "totalCitations": 317
+  "totalCitations": 317,
+  "homepageFirstAuthorYears": [
+    {
+      "year": 2026,
+      "title": "Compound mesoscale convective systems and low-pressure systems in tropical monsoon regions: Assessing their meteorology and precipitation",
+      "score": 2.5002
+    },
+    {
+      "year": 2025,
+      "title": "Similarities in meteorological composites among different atmospheric river detection tools during landfall over western coastal North America",
+      "score": 4.7716
+    }
+  ]
 }

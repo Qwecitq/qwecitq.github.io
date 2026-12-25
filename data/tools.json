@@ -1,0 +1,114 @@
+{
+  "note": "Tools, code, and datasets for Kwesi T. Quagraine. Add a new object to items. Keep service roles in data/service.json.",
+  "heading": "Tools, code, and datasets",
+  "lede": "Open packages, analysis repositories, and archived workflows that support the research. Forks and non-research repositories are omitted.",
+  "expertise": "Python, xarray, NumPy, pandas, Matplotlib, Cartopy, NCL, R, Fortran 95, shell scripting, CDO; Linux, HPC, parallel workflows; feature tracking, composites, extreme-value metrics, machine learning, satellite-image processing. Models and datasets: MPAS-A, CESM2-WACCM6, UKESM1-1, ARISE-SAI-1.5, NVIDIA SFNO/HENS, ERA5.",
+  "items": [
+    {
+      "name": "ARCaT — Atmospheric River Categorization Toolkit",
+      "type": "Open-source Python package",
+      "description": "Categorizes atmospheric-river events from integrated vapor transport on the Ralph et al. scale, with event-based and evolution-based modes.",
+      "meta": "v0.1.0 · 12 February 2026 · MIT",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/Qwecitq/arcat" },
+        { "label": "PyPI", "href": "https://pypi.org/project/arcat/" },
+        { "label": "Zenodo", "href": "https://doi.org/10.5281/zenodo.18624779" }
+      ]
+    },
+    {
+      "name": "HiLLA — High-Latitude Low-Altitude WAM Dynamics and Extreme Precipitation",
+      "type": "Research analysis repository",
+      "description": "Analysis notebooks for high-latitude, low-altitude stratospheric aerosol injection effects on West African monsoon dynamics and extreme precipitation.",
+      "meta": "Created 2026-09-10",
+      "links": [{ "label": "GitHub", "href": "https://github.com/Qwecitq/HiLLA" }]
+    },
+    {
+      "name": "Hurricane Maria MPAS-A pseudo-global-warming scripts and namelists",
+      "type": "Model workflow and analysis code",
+      "description": "Scripts and namelist files for MPAS-A control and pseudo-global-warming simulations, plus analysis scripts for the Hurricane Maria manuscript.",
+      "meta": "2026-01-07",
+      "links": [
+        { "label": "Zenodo", "href": "https://doi.org/10.5281/zenodo.18175853" },
+        { "label": "Related GitHub", "href": "https://github.com/Qwecitq/TAMU_TCG_MAAG1" }
+      ]
+    },
+    {
+      "name": "TAMU_TCG_MAAG1 — Texas A&M TCG MAAG simulations",
+      "type": "Research repository",
+      "description": "Workflow notes and scripts for running the TempestExtremes tropical-cyclone tracker on MPAS unstructured-grid MAAG simulations.",
+      "meta": "Created 2025-08-12",
+      "links": [{ "label": "GitHub", "href": "https://github.com/Qwecitq/TAMU_TCG_MAAG1" }]
+    },
+    {
+      "name": "Huge Ensembles Heatwave Forecasting over North Africa — Data and Code",
+      "type": "Dataset and sample code",
+      "description": "Data and sample code for huge-ensemble forecasting of three low-likelihood, high-impact North African heatwave events.",
+      "meta": "2025-11-06",
+      "links": [{ "label": "Zenodo", "href": "https://doi.org/10.5281/zenodo.17546565" }]
+    },
+    {
+      "name": "RGMA-Tempest-Runs-2025",
+      "type": "Research repository",
+      "description": "Scripts used to run TempestExtremes low-pressure-system tracking for the RGMA project.",
+      "meta": "2025-06-11",
+      "links": [{ "label": "GitHub", "href": "https://github.com/Qwecitq/RGMA-Tempest-Runs-2025" }]
+    },
+    {
+      "name": "Masters-Revised — AR detection tool composites",
+      "type": "Research code",
+      "description": "Scripts for composites and superimposition of atmospheric rivers over western coastal North America, supporting the 2025 JGR: Atmospheres paper.",
+      "meta": "Zenodo 2024-11-21",
+      "links": [
+        { "label": "GitHub", "href": "https://github.com/Qwecitq/Masters-Revised" },
+        { "label": "Zenodo", "href": "https://doi.org/10.5281/zenodo.14201407" }
+      ]
+    },
+    {
+      "name": "Masters-ARTMIP",
+      "type": "Research repository",
+      "description": "Atmospheric-river and MCS landfall selection scripts and analysis for ARTMIP-related master's research.",
+      "meta": "2022–2024",
+      "links": [{ "label": "GitHub", "href": "https://github.com/Qwecitq/Masters-ARTMIP" }]
+    },
+    {
+      "name": "DATA-ARRA",
+      "type": "Data processing script",
+      "description": "Arranges datasets from Excel to NetCDF and selects corresponding station data from gridded data.",
+      "meta": "2021-06-29",
+      "links": [{ "label": "GitHub", "href": "https://github.com/Qwecitq/DATA-ARRA" }]
+    },
+    {
+      "name": "Xarraynotes",
+      "type": "Teaching notes",
+      "description": "Compiled xarray notes for beginners.",
+      "meta": "2019-11-18",
+      "links": [{ "label": "GitHub", "href": "https://github.com/Qwecitq/Xarraynotes" }]
+    }
+  ],
+  "contributed": [
+    {
+      "title": "ARTMIP Tier 2 Paleo Source Data and Catalogues",
+      "year": 2024,
+      "note": "Community dataset; Kwesi Quagraine listed among creators.",
+      "href": "https://gdex.ucar.edu/datasets/d651019/"
+    },
+    {
+      "title": "Response of atmospheric river width and intensity to aquaplanet warming",
+      "year": 2025,
+      "note": "Dryad deposit; creator affiliation Indiana University Bloomington.",
+      "href": "https://doi.org/10.5061/dryad.wstqjq2zb"
+    },
+    {
+      "title": "Schedule-dependent heat exposure at United States host cities of the 2026 FIFA World Cup — data, figures and scripts",
+      "year": 2026,
+      "note": "Co-authored deposit with Kwesi Akumenyi Quagraine; listed here only as a contributed dataset.",
+      "href": "https://doi.org/10.5281/zenodo.21250589"
+    },
+    {
+      "title": "Extreme events as an inadequately explored measure of solar geoengineering performance — data and systematic review",
+      "year": 2026,
+      "note": "Co-authored deposit with Kwesi Akumenyi Quagraine; listed here only as a contributed dataset.",
+      "href": "https://doi.org/10.5281/zenodo.18363727"
+    }
+  ]
+}

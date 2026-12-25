@@ -1,7 +1,8 @@
 {
-  "note": "Edit courses, mentoring, tools, and service here. Each panel is rendered as a card. Links are optional.",
+  "note": "Edit courses and mentoring here. Tools live in data/tools.json and service lives in data/service.json.",
   "heading": "Instruction, mentorship, and open science.",
   "lede": "Teaching spans large introductory climate courses and advanced synoptic and data-analysis laboratories.",
+  "philosophy": "I lead undergraduate and graduate instruction in climate science, synoptic meteorology, weather analysis, and advanced Earth-science data analysis, with an emphasis on physical reasoning, reproducible computation, and the weather systems behind high-impact extremes.",
   "panels": [
     {
       "title": "Purdue University · 2026–Present",

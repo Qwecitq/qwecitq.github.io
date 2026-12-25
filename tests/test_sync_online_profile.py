@@ -109,6 +109,93 @@ class MergeTests(unittest.TestCase):
         self.assertEqual(summary["orcid"], sync.ORCID_T)
         self.assertEqual(summary["excluded_orcid"], sync.ORCID_A)
 
+    def test_first_author_relevance_prefers_cited_journal_article(self):
+        journal = {
+            "id": "jgr-2025",
+            "year": 2025,
+            "status": "published",
+            "title": "Similarities in meteorological composites",
+            "journal": "Journal of Geophysical Research: Atmospheres",
+            "doi": "10.1029/2024JD042163",
+            "oaPdf": "https://example.org/paper.pdf",
+            "firstAuthor": True,
+            "cited_by_count": 6,
+        }
+        preprint = {
+            "id": "melt-2025",
+            "year": 2025,
+            "status": "preprint",
+            "title": "MELT index",
+            "journal": "Preprint",
+            "firstAuthor": True,
+            "cited_by_count": 0,
+        }
+        journal_score = sync.relevance_breakdown(journal, 2026)
+        preprint_score = sync.relevance_breakdown(preprint, 2026)
+        self.assertGreater(journal_score["relevance_score"], preprint_score["relevance_score"])
+        self.assertEqual(journal_score["venue_tier"], "high-impact-earth-climate-journal")
+        self.assertAlmostEqual(journal_score["citation_velocity"], 3.0)
+
+    def test_homepage_selects_one_first_author_paper_per_year(self):
+        catalog = [
+            {
+                "id": "coauthor",
+                "year": 2025,
+                "status": "published",
+                "title": "Coauthored paper",
+                "journal": "Journal of Geophysical Research: Atmospheres",
+                "firstAuthor": False,
+                "cited_by_count": 40,
+            },
+            {
+                "id": "jgr-2025",
+                "year": 2025,
+                "status": "published",
+                "title": "Similarities in meteorological composites",
+                "journal": "Journal of Geophysical Research: Atmospheres",
+                "doi": "10.1029/2024JD042163",
+                "firstAuthor": True,
+                "cited_by_count": 6,
+            },
+            {
+                "id": "ijc-2025",
+                "year": 2025,
+                "status": "published",
+                "title": "South Indian Ocean high-pressure system",
+                "journal": "International Journal of Climatology",
+                "doi": "10.1002/joc.70031",
+                "firstAuthor": True,
+                "cited_by_count": 2,
+            },
+            {
+                "id": "mcs-2026",
+                "year": 2026,
+                "status": "published",
+                "title": "Compound mesoscale convective systems",
+                "journal": "Journal of Geophysical Research: Atmospheres",
+                "doi": "10.1029/2025JD046151",
+                "firstAuthor": True,
+                "cited_by_count": 1,
+            },
+            {
+                "id": "hidaya-2026",
+                "year": 2026,
+                "status": "published",
+                "title": "Rare tropical cyclones",
+                "journal": "Meteorological Applications",
+                "doi": "10.1002/met.70235",
+                "firstAuthor": True,
+                "cited_by_count": 0,
+            },
+        ]
+        selected = sync.select_homepage_first_author_by_year(catalog, current_year=2026)
+        years = [item["year"] for item in selected["years"]]
+        self.assertEqual(years, [2026, 2025])
+        self.assertEqual(selected["years"][0]["id"], "mcs-2026")
+        self.assertEqual(selected["years"][1]["id"], "jgr-2025")
+        self.assertTrue(all(item["firstAuthor"] for item in selected["years"]))
+        self.assertIn("log1p", selected["metric_description"])
+
     def test_merge_copies_cited_by_count(self):
         merged = sync.merge_online_into(
             {"title": "Paper", "citationCount": 1},

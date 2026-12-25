@@ -1,6 +1,6 @@
 {
   "note": "Merged publications catalog rendered by the site. Edit data/cv_publications.json or data/manual_publications.json, then rerun scripts/sync_online_profile.py.",
-  "last_synced": "2026-12-25T05:39:44+00:00",
+  "last_synced": "2026-12-25T06:03:19+00:00",
   "sync": {
     "label": "Synced via ORCID & OpenAlex",
     "orcid": "0000-0002-6452-1847",
@@ -18,6 +18,68 @@
     "source": "OpenAlex cited_by_count",
     "orcid": "0000-0002-6452-1847",
     "excluded_orcid": "0000-0002-7887-6040"
+  },
+  "homepage_first_author_by_year": {
+    "metric_description": "For each year with first-author work, the homepage shows the single highest-scoring Kwesi T. Quagraine first-author paper. The score adds four transparent parts: normalized citation impact log1p(cited_by_count)/log1p(100); citation velocity cited_by_count / max(1, current_year - year + 1); a venue tier that ranks high-impact Earth and climate journals above other peer-reviewed articles, then accepted manuscripts, then preprints or datasets; and a completeness bonus for a DOI, open-access PDF, and published or accepted status. Ties break by score, then citations, then title.",
+    "current_year": 2026,
+    "years": [
+      {
+        "id": "compound-mcs-lps-2026",
+        "year": 2026,
+        "title": "Compound mesoscale convective systems and low-pressure systems in tropical monsoon regions: Assessing their meteorology and precipitation",
+        "journal": "Journal of Geophysical Research: Atmospheres",
+        "status": "published",
+        "doi": "10.1029/2025JD046151",
+        "cited_by_count": 1,
+        "firstAuthor": true,
+        "corresponding": true,
+        "relevance_score": 2.5002,
+        "relevance_breakdown": {
+          "cited_by_count": 1,
+          "age_years": 1,
+          "citation_impact": 0.1502,
+          "citation_velocity": 1.0,
+          "venue_tier": "high-impact-earth-climate-journal",
+          "venue_score": 1.0,
+          "completeness_bonus": 0.35,
+          "completeness_parts": [
+            "doi",
+            "open-access",
+            "published-or-accepted"
+          ],
+          "relevance_score": 2.5002
+        },
+        "candidates_considered": 7
+      },
+      {
+        "id": "ar-composites-2025",
+        "year": 2025,
+        "title": "Similarities in meteorological composites among different atmospheric river detection tools during landfall over western coastal North America",
+        "journal": "Journal of Geophysical Research: Atmospheres",
+        "status": "published",
+        "doi": "10.1029/2024JD042163",
+        "cited_by_count": 6,
+        "firstAuthor": true,
+        "corresponding": true,
+        "relevance_score": 4.7716,
+        "relevance_breakdown": {
+          "cited_by_count": 6,
+          "age_years": 2,
+          "citation_impact": 0.4216,
+          "citation_velocity": 3.0,
+          "venue_tier": "high-impact-earth-climate-journal",
+          "venue_score": 1.0,
+          "completeness_bonus": 0.35,
+          "completeness_parts": [
+            "doi",
+            "open-access",
+            "published-or-accepted"
+          ],
+          "relevance_score": 4.7716
+        },
+        "candidates_considered": 4
+      }
+    ]
   },
   "publications": [
     {
