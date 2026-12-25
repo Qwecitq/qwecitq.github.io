@@ -20,7 +20,7 @@
   "headshotNote": "Set headshot to assets/img/headshot.jpg after saving that file. Leave null, or keep the path if the file is missing, to show the KTQ monogram.",
   "monogram": "KTQ",
   "about": {
-    "heading": "An early-career program in extremes, from process to prediction.",
+    "heading": "Decoding the physics and prediction of high-impact climate extremes.",
     "lede": "My work sits at the intersection of dynamical meteorology -- both single and compound meteorological processes --, climate extremes, and data-intensive Earth-system science.",
     "paragraphs": [
       "I am a Visiting Assistant Professor in the Department of Earth, Atmospheric, and Planetary Sciences at Purdue University. I lead undergraduate and graduate instruction in climate science, synoptic meteorology, weather analysis, and advanced Earth-science data analysis, and I am building an independent research program on extreme-weather dynamics, predictability, climate intervention, and process-oriented evaluation of AI weather models.",

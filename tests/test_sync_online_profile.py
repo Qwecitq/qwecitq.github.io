@@ -84,6 +84,39 @@ class MergeTests(unittest.TestCase):
         cv = sync.load_json(ROOT / "data" / "cv_publications.json")
         self.assertEqual(len(cv["publications"]), 26)
 
+    def test_citation_summary_uses_verified_openalex_counts(self):
+        verified = [
+            {
+                "openalexId": "https://openalex.org/W1",
+                "title": "Rare tropical cyclones",
+                "status": "published",
+                "doi": "10.1002/met.70235",
+                "cited_by_count": 12,
+            },
+            {
+                "openalexId": "https://openalex.org/W2",
+                "title": "Rare tropical cyclones",
+                "status": "preprint",
+                "preprintDoi": "10.31223/osf.io/example",
+                "cited_by_count": 4,
+            },
+        ]
+        catalog = [
+            {"title": "Rare tropical cyclones", "status": "published", "doi": "10.1002/met.70235"},
+        ]
+        summary = sync.summarize_citations(verified, catalog)
+        self.assertEqual(summary["total_citations"], 12)
+        self.assertEqual(summary["orcid"], sync.ORCID_T)
+        self.assertEqual(summary["excluded_orcid"], sync.ORCID_A)
+
+    def test_merge_copies_cited_by_count(self):
+        merged = sync.merge_online_into(
+            {"title": "Paper", "citationCount": 1},
+            {"cited_by_count": 9, "source": "openalex"},
+        )
+        self.assertEqual(merged["cited_by_count"], 9)
+        self.assertEqual(merged["citationCount"], 9)
+
 
 if __name__ == "__main__":
     unittest.main()

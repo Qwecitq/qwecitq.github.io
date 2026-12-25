@@ -117,18 +117,80 @@ a:hover {
   display: flex;
   align-items: baseline;
   gap: 0.55rem;
+  min-width: 0;
   color: var(--ink);
   text-decoration: none;
   font-family: var(--serif);
   font-size: 1.15rem;
 }
 
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 0;
+  max-width: 0;
+  margin: 0;
+  overflow: hidden;
+  opacity: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  white-space: nowrap;
+  transition: width 0.28s ease, max-width 0.28s ease, opacity 0.28s ease, margin 0.28s ease;
+}
+
+.brand #brand-name,
 .brand #brand-kicker {
+  transition: opacity 0.28s ease, max-width 0.28s ease, margin 0.28s ease;
+}
+
+.brand #brand-name {
+  max-width: 16rem;
+  white-space: nowrap;
+}
+
+.brand #brand-kicker {
+  max-width: 10rem;
   color: var(--gold);
   font-family: var(--sans);
   font-size: 0.72rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.site-header.is-scrolled .brand {
+  align-items: center;
+  gap: 0;
+}
+
+.site-header.is-scrolled .brand-mark {
+  width: auto;
+  max-width: 3.4rem;
+  padding-right: 0.15rem;
+  overflow: visible;
+  opacity: 1;
+}
+
+.site-header.is-scrolled #brand-name,
+.site-header.is-scrolled #brand-kicker {
+  max-width: 0;
+  margin: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+
+@media (min-width: 901px) {
+  .site-header.is-scrolled .nav {
+    justify-content: flex-start;
+    gap: 1.15rem;
+  }
+
+  .site-header.is-scrolled .nav-tools {
+    margin-left: auto;
+  }
 }
 
 .nav-links {
@@ -231,6 +293,33 @@ h1 {
   font-family: var(--serif);
   font-size: 1.28rem;
   line-height: 1.45;
+}
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 8.5rem));
+  gap: 0.85rem 1.4rem;
+  margin: 0 0 1.6rem;
+}
+
+.hero-metrics div {
+  min-width: 0;
+}
+
+.hero-metrics dt {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-metrics dd {
+  margin: 0.15rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: var(--ink);
 }
 
 .actions {
@@ -550,6 +639,12 @@ h1 {
   font: inherit;
 }
 
+.pub-summary {
+  margin: 0.85rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
 .pub-count,
 .sync-note {
   margin: 0 0 0.8rem;
@@ -638,6 +733,13 @@ h1 {
 .badge.gold {
   border-color: var(--gold);
   color: var(--gold);
+}
+
+.badge.cite {
+  border-color: transparent;
+  background: var(--gold-soft);
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
 }
 
 .year-label {
@@ -729,6 +831,14 @@ h1 {
     display: none;
   }
 
+  .site-header.is-scrolled .brand {
+    max-width: none;
+  }
+
+  .hero-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   h1 {
     font-size: clamp(2.1rem, 10vw, 3rem);
   }
@@ -769,6 +879,12 @@ h1 {
   }
 
   .question {
+    transition: none;
+  }
+
+  .brand-mark,
+  .brand #brand-name,
+  .brand #brand-kicker {
     transition: none;
   }
 }

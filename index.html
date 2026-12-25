@@ -25,7 +25,7 @@
 
     <header class="site-header">
       <div class="wrap nav">
-        <a class="brand" href="#top"><span id="brand-name">Kwesi T. Quagraine</span> <span id="brand-kicker">EAPS · Purdue</span></a>
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">KTQ</span><span id="brand-name">Kwesi T. Quagraine</span> <span id="brand-kicker">EAPS · Purdue</span></a>
         <nav aria-label="Primary">
           <ul class="nav-links" id="nav-links">
             <li><a href="#about">About</a></li>
@@ -53,6 +53,20 @@
             <h1 id="hero-name">Kwesi T. Quagraine, Ph.D.</h1>
             <p class="role" id="hero-title">Visiting Assistant Professor · Earth, Atmospheric, and Planetary Sciences · Purdue University</p>
             <p class="mission" id="hero-mission"></p>
+            <dl class="hero-metrics" id="hero-metrics" hidden>
+              <div>
+                <dt>Publications</dt>
+                <dd id="metric-publications">—</dd>
+              </div>
+              <div>
+                <dt>Citations</dt>
+                <dd id="metric-citations">—</dd>
+              </div>
+              <div>
+                <dt>First-author</dt>
+                <dd id="metric-first-author">—</dd>
+              </div>
+            </dl>
             <div class="actions" id="hero-actions"></div>
           </div>
           <figure class="portrait" id="portrait">
@@ -143,6 +157,7 @@
             <div>
               <h2 id="publications-heading"></h2>
               <p class="lede" id="publications-lede"></p>
+              <p class="pub-summary" id="pub-summary" hidden></p>
             </div>
           </div>
           <div class="toolbar">

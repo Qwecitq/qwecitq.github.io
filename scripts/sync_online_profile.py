@@ -278,6 +278,7 @@ def record_from_openalex(work: dict) -> dict:
         "source": "openalex",
         "cv": False,
         "citationCount": work.get("cited_by_count"),
+        "cited_by_count": work.get("cited_by_count"),
         "oaPdf": openalex_pdf(work),
         "openalexId": work.get("id"),
     }
@@ -401,8 +402,12 @@ def find_near_match(record: dict, catalog: list[dict]) -> dict | None:
 
 def merge_online_into(existing: dict, online: dict) -> dict:
     merged = dict(existing)
-    if online.get("citationCount") is not None:
-        merged["citationCount"] = online["citationCount"]
+    cited = online.get("cited_by_count")
+    if cited is None:
+        cited = online.get("citationCount")
+    if cited is not None:
+        merged["citationCount"] = cited
+        merged["cited_by_count"] = cited
     if online.get("oaPdf"):
         merged["oaPdf"] = online["oaPdf"]
     if online.get("openalexId"):
@@ -488,6 +493,49 @@ def sort_records(records: list[dict]) -> list[dict]:
         return (-int(year), status_rank.get(record.get("status"), 9), record.get("title") or "")
 
     return sorted(records, key=key)
+
+
+def citation_count_of(record: dict) -> int | None:
+    value = record.get("cited_by_count")
+    if value is None:
+        value = record.get("citationCount")
+    if isinstance(value, bool) or not isinstance(value, int):
+        return None
+    return value
+
+
+def summarize_citations(verified_online: list[dict], catalog: list[dict]) -> dict:
+    """Sum OpenAlex cited_by_count for verified Kwesi T. works, without preprint duplicates."""
+    published_titles = published_title_keys(catalog)
+    seen = set()
+    total = 0
+    counted = 0
+    for record in verified_online:
+        key = record.get("openalexId") or normalize_doi(record.get("doi") or record.get("preprintDoi")) or normalize_title(record.get("title"))
+        if not key or key in seen:
+            continue
+        if record.get("status") == "preprint":
+            title_key = normalize_title(record.get("title"))
+            near_published = any(
+                titles_near_duplicate(record.get("title"), item.get("title"))
+                for item in catalog
+                if item.get("status") == "published" or item.get("doi")
+            )
+            if title_key in published_titles or near_published:
+                continue
+        seen.add(key)
+        count = citation_count_of(record)
+        if count is None:
+            continue
+        total += count
+        counted += 1
+    return {
+        "total_citations": total,
+        "cited_works": counted,
+        "source": "OpenAlex cited_by_count",
+        "orcid": ORCID_T,
+        "excluded_orcid": ORCID_A,
+    }
 
 
 def comparable(payload: dict) -> dict:
@@ -604,6 +652,7 @@ def build_catalog(dry_run: bool = False) -> dict:
             "cvCount": len(cv_ids),
             "recordCount": len(catalog),
         },
+        "summary": summarize_citations(verified_online, catalog),
         "publications": catalog,
     }
 
@@ -614,6 +663,7 @@ def build_catalog(dry_run: bool = False) -> dict:
         "cvCount": len(cv_ids),
         "orcidClaimedDois": len(claimed_dois),
         "openalexWorks": len(openalex_works),
+        "totalCitations": payload["summary"]["total_citations"],
     }
     if dry_run:
         print(json.dumps(report, indent=2))

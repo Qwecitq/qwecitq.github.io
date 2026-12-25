@@ -11,10 +11,22 @@
   const nodes = Array.from(document.querySelectorAll(".node"));
   const systemsCopy = document.getElementById("systems-copy");
   const syncNote = document.getElementById("sync-note");
+  const header = document.querySelector(".site-header");
+  const pubSummary = document.getElementById("pub-summary");
+  const heroMetrics = document.getElementById("hero-metrics");
 
   let publications = [];
+  let publicationSummary = {};
   let activeFilter = "all";
   let focuses = {};
+
+  function updateHeaderState() {
+    if (!header) return;
+    header.classList.toggle("is-scrolled", window.scrollY > 40);
+  }
+
+  updateHeaderState();
+  window.addEventListener("scroll", updateHeaderState, { passive: true });
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
@@ -224,6 +236,31 @@
     renderPanels("tools-panels", tools.panels);
   }
 
+  function citationValue(pub) {
+    const value = pub && (pub.cited_by_count ?? pub.citationCount);
+    return typeof value === "number" && Number.isFinite(value) ? value : 0;
+  }
+
+  function publicationTotalCitations(pubsPayload) {
+    const summary = (pubsPayload && pubsPayload.summary) || publicationSummary || {};
+    if (typeof summary.total_citations === "number") return summary.total_citations;
+    return (publications || []).reduce((sum, pub) => sum + citationValue(pub), 0);
+  }
+
+  function renderCitationSummary(pubsPayload) {
+    const total = publicationTotalCitations(pubsPayload);
+    const records = (pubsPayload && pubsPayload.publications) || publications;
+    const firstAuthor = records.filter((pub) => pub.firstAuthor).length;
+    setText("metric-publications", String(records.length));
+    setText("metric-citations", String(total));
+    setText("metric-first-author", String(firstAuthor));
+    if (heroMetrics) heroMetrics.hidden = false;
+    if (pubSummary) {
+      pubSummary.hidden = false;
+      pubSummary.textContent = `${records.length} records · ${total} verified citations from OpenAlex works tied to ORCID 0000-0002-6452-1847`;
+    }
+  }
+
   function formatAuthors(authors) {
     return (authors || [])
       .map((name) => {
@@ -272,9 +309,10 @@
         const pdf = pub.oaPdf
           ? `<a class="badge" href="${escapeHtml(pub.oaPdf)}" target="_blank" rel="noopener noreferrer">${/\.pdf(\?|$)/i.test(pub.oaPdf) || /\/pdf(\/|$|\?)/i.test(pub.oaPdf) ? "PDF" : "Open access"}</a>`
           : "";
+        const citeCount = citationValue(pub);
         const cites =
-          typeof pub.citationCount === "number" && pub.citationCount > 0
-            ? `<span class="badge">${escapeHtml(String(pub.citationCount))} citations</span>`
+          citeCount > 0
+            ? `<span class="badge cite">${escapeHtml(String(citeCount))} ${citeCount === 1 ? "citation" : "citations"}</span>`
             : "";
         const details = pub.details ? `, ${escapeHtml(pub.details)}` : "";
         return `
@@ -351,6 +389,8 @@
       renderNews(news);
       renderTeaching(teaching);
       publications = pubs.publications || [];
+      publicationSummary = pubs.summary || {};
+      renderCitationSummary(pubs);
       renderPublications();
       if (pubs.last_synced) {
         const label = (pubs.sync && pubs.sync.label) || "Synced via ORCID & OpenAlex";

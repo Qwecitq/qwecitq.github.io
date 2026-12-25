@@ -1,6 +1,6 @@
 {
   "note": "Merged publications catalog rendered by the site. Edit data/cv_publications.json or data/manual_publications.json, then rerun scripts/sync_online_profile.py.",
-  "last_synced": "2026-12-25T03:18:13+00:00",
+  "last_synced": "2026-12-25T05:39:44+00:00",
   "sync": {
     "label": "Synced via ORCID & OpenAlex",
     "orcid": "0000-0002-6452-1847",
@@ -11,6 +11,13 @@
     ],
     "cvCount": 26,
     "recordCount": 32
+  },
+  "summary": {
+    "total_citations": 317,
+    "cited_works": 30,
+    "source": "OpenAlex cited_by_count",
+    "orcid": "0000-0002-6452-1847",
+    "excluded_orcid": "0000-0002-7887-6040"
   },
   "publications": [
     {
@@ -44,6 +51,7 @@
         "openalex"
       ],
       "citationCount": 2,
+      "cited_by_count": 2,
       "oaPdf": "https://repository.library.noaa.gov/view/noaa/75697/noaa_75697_DS1.pdf",
       "openalexId": "https://openalex.org/W7138831151"
     },
@@ -74,6 +82,7 @@
         "openalex"
       ],
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://doi.org/10.1002/asl2.70056",
       "openalexId": "https://openalex.org/W7172423790"
     },
@@ -107,6 +116,7 @@
         "openalex"
       ],
       "citationCount": 1,
+      "cited_by_count": 1,
       "oaPdf": "https://doi.org/10.1029/2025jd046151",
       "openalexId": "https://openalex.org/W7161116975"
     },
@@ -138,6 +148,7 @@
       "source": "openalex",
       "cv": false,
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL123975",
       "openalexId": "https://openalex.org/W7213549588",
       "sources": [
@@ -169,6 +180,7 @@
         "openalex"
       ],
       "citationCount": 4,
+      "cited_by_count": 4,
       "oaPdf": "https://repository.library.noaa.gov/view/noaa/74906/noaa_74906_DS1.pdf",
       "openalexId": "https://openalex.org/W7123903725"
     },
@@ -198,6 +210,7 @@
         "openalex"
       ],
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://iopscience.iop.org/article/10.1088/2515-7620/ae9f31/pdf",
       "openalexId": "https://openalex.org/W7204247997"
     },
@@ -232,6 +245,7 @@
       "source": "openalex",
       "cv": false,
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": null,
       "openalexId": "https://openalex.org/W7222919123"
     },
@@ -260,6 +274,7 @@
         "openalex"
       ],
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://doi.org/10.1002/met.70235",
       "openalexId": "https://openalex.org/W7204755014"
     },
@@ -285,6 +300,7 @@
         "openalex"
       ],
       "citationCount": 1,
+      "cited_by_count": 1,
       "oaPdf": "https://iopscience.iop.org/article/10.1088/2515-7620/ae9139/pdf",
       "openalexId": "https://openalex.org/W7171417520"
     },
@@ -318,6 +334,7 @@
         "openalex"
       ],
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://doi.org/10.22541/au.177032771.12156349/v1",
       "openalexId": "https://openalex.org/W7128014015"
     },
@@ -342,6 +359,7 @@
       "source": "openalex",
       "cv": false,
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://www.researchsquare.com/article/rs-11210628/latest.pdf",
       "openalexId": "https://openalex.org/W7224107541"
     },
@@ -397,6 +415,7 @@
         "openalex"
       ],
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://www.researchsquare.com/article/rs-9315964/latest.pdf",
       "openalexId": "https://openalex.org/W7155438050",
       "preprintDoi": "10.21203/rs.3.rs-9315964/v1"
@@ -426,6 +445,7 @@
         "openalex"
       ],
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://doi.org/10.22541/au.176599423.36287665/v1",
       "openalexId": "https://openalex.org/W7115705238"
     },
@@ -482,6 +502,7 @@
         "openalex"
       ],
       "citationCount": 4,
+      "cited_by_count": 4,
       "oaPdf": "https://iopscience.iop.org/article/10.1088/2752-5295/ade61a/pdf",
       "openalexId": "https://openalex.org/W4411443302"
     },
@@ -516,6 +537,7 @@
         "openalex"
       ],
       "citationCount": 9,
+      "cited_by_count": 9,
       "oaPdf": "https://doi.org/10.1088/2752-5295/adee3c",
       "openalexId": "https://openalex.org/W4412183724"
     },
@@ -546,6 +568,7 @@
         "openalex"
       ],
       "citationCount": 2,
+      "cited_by_count": 2,
       "oaPdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/joc.70031",
       "openalexId": "https://openalex.org/W4412099087"
     },
@@ -579,6 +602,7 @@
         "openalex"
       ],
       "citationCount": 8,
+      "cited_by_count": 8,
       "oaPdf": "https://essopenarchive.org/doi/pdf/10.22541/essoar.172451263.33810465",
       "openalexId": "https://openalex.org/W4405992485"
     },
@@ -609,6 +633,7 @@
         "openalex"
       ],
       "citationCount": 3,
+      "cited_by_count": 3,
       "oaPdf": "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000651&type=printable",
       "openalexId": "https://openalex.org/W4413824329"
     },
@@ -637,6 +662,7 @@
         "openalex"
       ],
       "citationCount": 6,
+      "cited_by_count": 6,
       "oaPdf": "https://openresearch-repository.anu.edu.au/bitstreams/20530642-a0f9-4145-9f29-3f61670bdc4a/download",
       "openalexId": "https://openalex.org/W4410550303"
     },
@@ -667,6 +693,7 @@
         "openalex"
       ],
       "citationCount": 1,
+      "cited_by_count": 1,
       "oaPdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025JD043367",
       "openalexId": "https://openalex.org/W4412056361"
     },
@@ -696,6 +723,7 @@
         "openalex"
       ],
       "citationCount": 6,
+      "cited_by_count": 6,
       "oaPdf": "https://escholarship.org/content/qt09p2f9bb/qt09p2f9bb.pdf",
       "openalexId": "https://openalex.org/W4408750973"
     },
@@ -725,6 +753,7 @@
       "source": "openalex",
       "cv": false,
       "citationCount": 3,
+      "cited_by_count": 3,
       "oaPdf": "https://doi.org/10.1002/met.70125",
       "openalexId": "https://openalex.org/W4416989360"
     },
@@ -748,6 +777,7 @@
       "source": "openalex",
       "cv": false,
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://doi.org/10.5194/egusphere-2025-1574",
       "openalexId": "https://openalex.org/W4409977934"
     },
@@ -776,6 +806,7 @@
         "openalex"
       ],
       "citationCount": 6,
+      "cited_by_count": 6,
       "oaPdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/asl.1266",
       "openalexId": "https://openalex.org/W4402007677"
     },
@@ -808,6 +839,7 @@
         "openalex"
       ],
       "citationCount": 12,
+      "cited_by_count": 12,
       "oaPdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2023GL107236",
       "openalexId": "https://openalex.org/W4394786751"
     },
@@ -837,6 +869,7 @@
         "openalex"
       ],
       "citationCount": 21,
+      "cited_by_count": 21,
       "oaPdf": "https://www.sciencedirect.com/science/article/pii/S2468227624002539/pdf",
       "openalexId": "https://openalex.org/W4400366648"
     },
@@ -867,6 +900,7 @@
         "openalex"
       ],
       "citationCount": 18,
+      "cited_by_count": 18,
       "oaPdf": "https://www.mdpi.com/2073-4433/13/7/999/pdf?version=1655804294",
       "openalexId": "https://openalex.org/W4283273646"
     },
@@ -898,6 +932,7 @@
       "source": "openalex",
       "cv": false,
       "citationCount": 0,
+      "cited_by_count": 0,
       "oaPdf": "https://www.authorea.com/doi/pdf/10.22541/au.165712587.76658353/v1",
       "openalexId": "https://openalex.org/W4286633598"
     },
@@ -927,6 +962,7 @@
         "openalex"
       ],
       "citationCount": 136,
+      "cited_by_count": 136,
       "oaPdf": "https://link.springer.com/content/pdf/10.1007/s41748-021-00203-y.pdf",
       "openalexId": "https://openalex.org/W3128498258"
     },
@@ -955,6 +991,7 @@
         "openalex"
       ],
       "citationCount": 74,
+      "cited_by_count": 74,
       "oaPdf": "https://www.mdpi.com/2225-1154/8/10/111/pdf?version=1601979457",
       "openalexId": "https://openalex.org/W3092018319"
     }
