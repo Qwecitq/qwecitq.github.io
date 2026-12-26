@@ -377,7 +377,7 @@
     const summary = document.getElementById("pub-summary");
     if (summary) {
       summary.hidden = false;
-      summary.textContent = `${publications.length} records · ${publicationSummary.total_citations || 0} verified citations from OpenAlex works tied to ORCID 0000-0002-6452-1847`;
+      summary.textContent = `${publications.length} records · ${publicationSummary.total_citations || 0} Citations from OpenAlex works tied to ORCID 0000-0002-6452-1847`;
     }
     setText("metric-description", homepageHighlights.metric_description || "");
     const picks = document.getElementById("metric-picks");
